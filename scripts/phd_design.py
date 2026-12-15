@@ -7,6 +7,9 @@ from datetime import date
 
 ID = 'phd-design'
 E = html.escape
+# Keep the literature-review material out of numbered contents while retaining
+# existing deep links and annotation targets.
+UNNUMBERED_DETAIL = frozenset({'p1-review'})
 FIELDS = (
     ('question', '科学问题'), ('what', '做什么'), ('how', '怎么做'),
     ('validation', '数据与验证'), ('confirmed', '已确认'), ('pending', '待定'),
@@ -206,7 +209,8 @@ def detail_links(zh, en, paper_number, static):
         return ('#' if static else '#/'+ID+'/')+key
     def toc(n, m, position):
         children = ''.join(toc(k,l,position+'.'+str(j)) for j,(k,l) in
-                           enumerate(zip(n.get('subsections',[]),m.get('subsections',[]),strict=True),1))
+                           enumerate(zip(n.get('subsections',[]),m.get('subsections',[]),strict=True),1)
+                           if k['id'] not in UNNUMBERED_DETAIL)
         sub = '<ol>'+children+'</ol>' if children else ''
         lead = ' class="pd-lead"' if n.get('role')=='lead' else ''
         return (f'<li{lead}><a href="{href("pd-section-"+n["id"])}">'
@@ -224,7 +228,8 @@ def detail_navigation(source, english, static=False):
             groups.append('')
             continue
         main = sum(n.get('role')!='lead' for n in zh['sections'])
-        subs = sum(len(n.get('subsections',[])) for n in zh['sections'])
+        subs = sum(k['id'] not in UNNUMBERED_DETAIL
+                   for n in zh['sections'] for k in n.get('subsections',[]))
         z = f'{main} 节、{subs} 小节'
         e = f'{main} sections, {subs} subsections'
         if static:
@@ -263,6 +268,10 @@ def detail_html(zh, en, paper_number, static):
                        zip(n.get('history',[]),m.get('history',[]),strict=True))
         children = ''.join(entry(k,l,position+'.'+str(j),level+1) for j,(k,l) in
                            enumerate(zip(n.get('subsections',[]),m.get('subsections',[]),strict=True),1))
+        if n['id'] in UNNUMBERED_DETAIL:
+            return (f'<aside class="pd-unit pd-level-{level} pd-auxiliary" id="{sid}">'
+                    f'<p data-no-terms><strong><a href="{href(sid)}">{title}</a></strong></p>'
+                    +''.join(blocks)+rows+children+'</aside>')
         back = (f'<a class="pd-back" href="{href(index_id)}">'
                 f'{pair("返回本篇目录","Back to study outline")}</a>') if level==4 else ''
         return (f'<div class="pd-unit pd-level-{level}" id="{sid}">'
@@ -448,9 +457,10 @@ def compile_module(root, changes):
         count += 1
     section_count = sum(len(d['sections']) for d in details)
     leads = sum(n.get('role')=='lead' for n in units)
+    auxiliary = sum(n['id'] in UNNUMBERED_DETAIL for n in units)
     outline = dict(sections=section_count, numberedSections=section_count-leads,
-                   leads=leads, subsections=len(units)-section_count,
-                   paragraphs=sum(len(n['body']) for n in units))
+                   leads=leads, subsections=len(units)-section_count-auxiliary,
+                   auxiliary=auxiliary, paragraphs=sum(len(n['body']) for n in units))
     citation = f'工作题 · 设计版 v{source["version"]} · {source["updated"]} · 依据课题提案、研究设计讨论和阶段汇报整理'
     guide = dict(id=ID, title=source['title'],type='guide',stage='博士论文设计',summary=source['summary'],
                  sections=sections,citation=citation,minutes=13,related=source['related']+[changes[-1]['id']],

@@ -29,7 +29,18 @@ def layout(page):
     module = json.loads((OUT/'release.json').read_text())['researchModules']['phdDesign']
     assert page.locator('.pd-module .pd-revision').count() == module['records']
     assert page.locator('.pd-module .pd-level-4').count() == module['outline']['sections']
-    assert page.locator('.pd-module .pd-level-5').count() == module['outline']['subsections']
+    assert page.locator('.pd-module .pd-level-5:not(.pd-auxiliary)').count() == module['outline']['subsections']
+    auxiliary = page.locator('.pd-module .pd-auxiliary')
+    assert auxiliary.count() == module['outline']['auxiliary'] == 1
+    assert auxiliary.get_attribute('id') == 'pd-section-p1-review'
+    assert auxiliary.locator('.pd-position,h4,h5').count() == 0
+    assert auxiliary.locator('[data-block]').evaluate_all(
+        'rows => rows.map(p=>[p.id,p.dataset.block])') == [
+            ['pd-point-p1-review-b1','pd-point-p1-review-b1'],
+            ['pd-point-p1-review-b2','pd-point-p1-review-b2']]
+    assert page.locator('.pd-outline a[href$="pd-section-p1-review"],'
+                        '.pd-content-group a[href$="pd-section-p1-review"]').count() == 0
+    assert page.locator('#pd-section-p1-agrisilvicultural h5 .pd-position').text_content() == '1.3.2'
     assert page.locator('.pd-module [data-block^=pd-point-]').count() == module['outline']['paragraphs']
     required = set('p1-scale p1-method p1-scope p1-division p1-purpose p2-data p2-references p2-tool p2-choice p2-interface p2-inputs p3-normal p3-timing p3-preseason p3-scenarios'.split())
     ids = page.locator('.pd-module .pd-revision').evaluate_all("els => els.map(el=>el.id)")
@@ -85,6 +96,19 @@ def check_language(page, static=False):
         if not static:
             assert note.input_value() == 'Synthetic design note'
         layout(page)
+
+
+def preserved_review_target(page, target='pd-section-p1-review'):
+    # Existing shared and annotation links must continue to land on old IDs.
+    match = page.locator('#'+target)
+    match.wait_for(state='visible')
+    page.wait_for_function("""id => {
+        const y = document.getElementById(id)?.getBoundingClientRect().top;
+        return y >= 0 && y <= Math.min(245, innerHeight-1);
+    }""",arg=target)
+    assert page.evaluate('location.hash').endswith(target)
+    assert page.locator('#pd-section-p1-review').locator('#pd-point-p1-review-b1').is_visible()
+    assert page.locator('#pd-section-p1-review').locator('#pd-point-p1-review-b2').is_visible()
 
 
 def run(browser, url):
@@ -154,6 +178,11 @@ def run(browser, url):
         assert page.evaluate('location.hash') == url_hash
         assert 0 <= page.locator('#'+url_hash.split('/')[-1]).bounding_box()['y'] <= 245
         assert group.get_attribute('open') is not None
+    for width, target in [(1300,'pd-section-p1-review'),(390,'pd-point-p1-review-b1')]:
+        page.set_viewport_size({'width':width,'height':870})
+        page.goto(url+ROUTE+'/'+target)
+        ready(page)
+        preserved_review_target(page,target)
     page.goto(url + '#/liang-2022')
     page.locator('#note').fill('Synthetic legacy note')
     page.goto(url + ROUTE)
@@ -185,6 +214,8 @@ def run(browser, url):
     target.click()
     assert static.evaluate('location.hash') == deep_link
     assert 0 <= static.locator(deep_link).bounding_box()['y'] <= 245
+    static.goto(url+'read/phd-design.html#pd-section-p1-review')
+    preserved_review_target(static)
     static.close()
     portable = browser.new_page(viewport={'width': 390, 'height': 844})
     portable.on('pageerror', lambda error: errors.append(str(error)))
@@ -204,6 +235,9 @@ def run(browser, url):
     ready(portable)
     assert portable.evaluate('location.hash') == url_hash
     assert portable.locator('#'+url_hash.split('/')[-1]).count() == 1
+    portable.goto((OUT / 'downloads/Paper-Lab-offline.html').as_uri() + ROUTE + '/pd-section-p1-review')
+    ready(portable)
+    preserved_review_target(portable)
     portable.close()
     assert not errors, errors
 
