@@ -11,6 +11,10 @@ FIELDS = (
     ('question', '科学问题'), ('what', '做什么'), ('how', '怎么做'),
     ('validation', '数据与验证'), ('confirmed', '已确认'), ('pending', '待定'),
 )
+EN_FIELDS = {
+    'question': 'Research question', 'what': 'Research scope', 'how': 'Methods',
+    'validation': 'Data and validation', 'confirmed': 'Agreed', 'pending': 'Open decisions',
+}
 # Only textual labels and DOI links from editorial material, never arbitrary HTML.
 REF = re.compile(r'\[([^\[\]\n]{1,128})\]\((https://doi\.org/10\.\d{4,9}/[-._a-zA-Z0-9;/()]+)\)')
 
@@ -60,60 +64,109 @@ def validate(source):
         raise ValueError('Only reviewed public design text and DOI citations may be added.')
 
 
-def overview(source, static):
+def pair(zh, en, *, formatter=E, block=False):
+    style = ' pd-stack' if block else ''
+    return (f'<span class="pd-zh{style}" lang="zh-CN">{formatter(zh)}</span>'
+            f'<span class="pd-en{style}" lang="en">{formatter(en)}</span>')
+
+
+def validate_translation(source, english):
+    def check(zh, en):
+        if not isinstance(en, str) or not en.strip():
+            raise ValueError('Missing English design text')
+        if [r[1] for r in REF.findall(zh)] != [r[1] for r in REF.findall(en)]:
+            raise ValueError('Different reference targets')
+    def checks(z, e):
+        for zh, en in zip(z, e, strict=True):
+            check(zh, en)
+    for name in ('title','summary','bridge'):
+        check(source[name],english[name])
+    checks(source['objectives'],english['objectives'])
+    for zp, ep in zip(source['papers'],english['papers'],strict=True):
+        for name in ('title','short','step'):
+            check(zp[name],ep[name])
+        for name, _ in FIELDS:
+            checks(zp[name],ep[name])
+        for z, e in zip(zp['history'],ep['history'],strict=True):
+            if z['id'] != e['id']:
+                raise ValueError('Revision translation attached to wrong ID')
+            for name in ('topic','text'):
+                check(z[name],e[name])
+    for z, e in zip(source['extra'],english['extra'],strict=True):
+        check(z['title'],e['title'])
+        checks(z['paragraphs'],e['paragraphs'])
+    clean = REF.sub('', json.dumps(english, ensure_ascii=False))
+    if re.search(r'https?://|\.pptx\b|\.docx\b|file://|/private/|@[a-z0-9-]+\.', clean, re.I):
+        raise ValueError('Only reviewed public design text and DOI citations may be added.')
+
+
+def overview(source, english, static):
     def anchor(key):
         return ('#' if static else '#/'+ID+'/')+key
     links = ''.join(
-        f'<a href="{anchor("s"+str(i))}"><span>0{i+1}</span><b>{E(p["short"])}</b>'
-        f'<small>{E(p["step"])}</small></a>' for i,p in enumerate(source['papers']))
-    goals = ''.join(f'<div><dt>O{i+1}</dt><dd>{E(text)}</dd></div>'
-                    for i,text in enumerate(source['objectives']))
-    return (f'<nav class="pd-steps" aria-label="三篇论文">{links}</nav>'
-            '<div class="pd-aims"><h2>课题目标</h2>'
-            f'<dl>{goals}</dl><p>{E(source["bridge"])}</p></div>')
+        f'<a href="{anchor("s"+str(i))}"><span>0{i+1}</span><b>{pair(p["short"],q["short"])}</b>'
+        f'<small>{pair(p["step"],q["step"])}</small></a>'
+        for i,(p,q) in enumerate(zip(source['papers'],english['papers'],strict=True)))
+    goals = ''.join(f'<div><dt>O{i+1}</dt><dd>{pair(zh,en,block=True)}</dd></div>'
+                    for i,(zh,en) in enumerate(zip(source['objectives'],english['objectives'],strict=True)))
+    return (f'<nav class="pd-steps" aria-label="三篇论文 / Three studies">{links}</nav>'
+            f'<div class="pd-aims"><h2>{pair("课题目标","Project objectives")}</h2>'
+            f'<dl>{goals}</dl><p>{pair(source["bridge"],english["bridge"],block=True)}</p></div>')
 
 
-def revision(item, static):
+def revision(item, english, static):
     key = 'rev-'+item['id']
     href = ('#' if static else '#/'+ID+'/')+key
-    title = E(item['topic'])
+    title = pair(item['topic'],english['topic'])
+    text = pair(item['text'],english['text'],block=True)
     return (f'<details class="pd-revision" id="{key}"><summary data-no-terms>'
-            f'<span>修订记录</span> {title} <small>{E(item["date"])}</small></summary>'
-            f'<div><p id="{key}-text" data-block="{key}-text">{E(item["text"])}</p>'
-            f'<a href="{href}" aria-label="链接到修订记录：{title}">本条链接</a></div></details>')
+            f'<b class="pd-record-label">{pair("修订记录","Revision")}</b> '
+            f'{title} <small>{E(item["date"])}</small></summary>'
+            f'<div><p id="{key}-text" data-block="{key}-text">{text}</p>'
+            f'<a href="{href}">{pair("本条链接","Link to this revision")}</a></div></details>')
 
 
-def paragraph(text, key, index):
-    head = ''
-    if '：' in text:
-        label, rest = text.split('：',1)
-        if len(label) < 25 and '。' not in label:
-            head, text = '<strong>'+E(label)+'：</strong>', rest
+def styled_text(text):
+    for marker in ('：', ': '):
+        if marker in text:
+            label, rest = text.split(marker,1)
+            if len(label) < (25 if marker == '：' else 30) and '。' not in label and '.' not in label:
+                return '<strong>'+E(label+marker)+'</strong>'+inline(rest)
+            break
+    return inline(text)
+
+
+def paragraph(text, english, key, index):
     anchor = 'pd-'+key+'-'+str(index+1)
-    return f'<p id="{anchor}" data-block="{anchor}">{head}{inline(text)}</p>'
+    return f'<p id="{anchor}" data-block="{anchor}">{pair(text,english,formatter=styled_text,block=True)}</p>'
 
 
-def article(source, static=False):
+def article(source, english, static=False):
     parts = []
-    for i,paper in enumerate(source['papers']):
+    for i,(paper,translated) in enumerate(zip(source['papers'],english['papers'],strict=True)):
         content = []
         for field,label in FIELDS:
             key = f'p{i+1}-{field}'
-            block = ''.join(paragraph(text,key,n) for n,text in enumerate(paper[field]))
-            records = ''.join(revision(row,static) for row in paper['history'] if row['field'] == field)
-            content.append(f'<div class="pd-field pd-{field}" id="{key}"><h3 data-no-terms>{label}</h3>{block}{records}</div>')
+            block = ''.join(paragraph(zh,en,key,n)
+                            for n,(zh,en) in enumerate(zip(paper[field],translated[field],strict=True)))
+            records = ''.join(revision(row,en,static) for row,en in zip(paper['history'],translated['history'],strict=True)
+                              if row['field'] == field)
+            content.append(f'<div class="pd-field pd-{field}" id="{key}"><h3 data-no-terms>{pair(label,EN_FIELDS[field])}</h3>{block}{records}</div>')
         parts.append(''.join(content))
-    for i,extra in enumerate(source['extra']):
-        parts.append(''.join(paragraph(text,'extra-'+str(i),n)
-                             for n,text in enumerate(extra['paragraphs'])))
+    for i,(extra,translation) in enumerate(zip(source['extra'],english['extra'],strict=True)):
+        parts.append(''.join(paragraph(zh,en,'extra-'+str(i),n)
+                             for n,(zh,en) in enumerate(zip(extra['paragraphs'],translation['paragraphs'],strict=True))))
     return parts
 
 
 def compile_module(root, changes):
     raw = (root/'resources/phd-design.json').read_bytes()
+    translation = (root/'resources/phd-design.en.json').read_bytes()
     source = json.loads(raw.decode('utf-8'))
+    english = json.loads(translation.decode('utf-8'))
     digest = hashlib.sha256(raw).hexdigest()
     validate(source)
+    validate_translation(source,english)
     if not changes or any(row['module'] != ID for row in changes):
         raise ValueError('Missing or invalid design log')
     sections = []
@@ -128,24 +181,41 @@ def compile_module(root, changes):
     guide = dict(id=ID, title=source['title'],type='guide',stage='博士论文设计',summary=source['summary'],
                  sections=sections,citation=citation,minutes=13,related=source['related']+[changes[-1]['id']],
                  tags=['研究设计','农林复合','F-AMS','适应性管理'],quiz=[],objectives=source['objectives'])
+    titles = [p['title'] for p in english['papers']] + [x['title'] for x in english['extra']]
+    kinds = ['Study 1','Study 2','Study 3','Research design','Research design']
+    english_citation = f'Working titles · Design v{source["version"]} · {source["updated"]} · Project proposal, research design discussions and progress presentation'
+    labels = {
+        'title': pair(guide['title'],english['title'],block=True),
+        'summary': pair(guide['summary'],english['summary'],block=True),
+        'eyebrow': pair('博士论文设计','Doctoral research design'),
+        'citation': pair(citation,english_citation,block=True),
+        'titles': [pair(section[0],en) for section,en in zip(sections,titles,strict=True)],
+        'kinds': [pair(section[1],en) for section,en in zip(sections,kinds,strict=True)],
+    }
     design = dict(id=ID,version=source['version'],updated=source['updated'],contentSHA256=digest,
-                  records=count,overview=overview(source,False),
-                  parts=article(source),short=[p['short'] for p in source['papers']])
-    return source, [guide,*changes], design
+                  englishSHA256=hashlib.sha256(translation).hexdigest(),languages=('zh','en','both'),
+                  records=count,overview=overview(source,english,False), labels=labels,
+                  parts=article(source,english),short=[p['short'] for p in source['papers']])
+    return (source,english), [guide,*changes], design
 
 
-def static_design(guide, source):
+def static_design(guide, sources, design):
+    source, english = sources
+    labels = design['labels']
     blocks = ''.join(
-        f'<section id="s{i}"><span class="kind">{E(kind)}</span><h2>{E(title)}</h2>'
+        f'<section id="s{i}"><span class="kind">{labels["kinds"][i]}</span><h2>{labels["titles"][i]}</h2>'
         f'<div class="prose">{content}</div></section>'
-        for i,((title,kind,_),content) in enumerate(zip(guide['sections'],article(source,True),strict=True)))
-    links = ''.join(f'<a href="{key}.html">{E(label)}</a>' for key,label in (
-        ('topic6-requirements','原课题目标与边界'),('farmdesign-2012','FarmDESIGN'),('farmsteps-2026','FarmSTEPS'),
-        (guide['related'][-1],'更新记录')))
-    return ('<article class="reader pd-module"><header class="articlehead"><span class="eyebrow">博士论文设计</span>'
-            f'<h1>{E(guide["title"])}</h1><p class="citation">{E(guide["citation"])}</p>'
-            f'<p class="summary">{E(guide["summary"])}</p><a href="../index.html#/{ID}">交互版与笔记</a></header>'
-            f'{overview(source,True)}{blocks}<div class="source-links">{links}</div></article>')
+        for i,content in enumerate(article(source,english,True)))
+    links = ''.join(f'<a href="{key}.html">{pair(zh,en)}</a>' for key,zh,en in (
+        ('topic6-requirements','原课题目标与边界','Original project objectives and scope'),
+        ('farmdesign-2012','FarmDESIGN','FarmDESIGN'),('farmsteps-2026','FarmSTEPS','FarmSTEPS'),
+        (guide['related'][-1],'更新记录','Release notes')))
+    link = pair('交互版与笔记','Interactive reader and notes')
+    return ('<article class="reader pd-module" data-pd-static><header class="articlehead">'
+            f'<span class="eyebrow">{labels["eyebrow"]}</span><h1>{labels["title"]}</h1>'
+            f'<p class="citation">{labels["citation"]}</p><p class="summary">{labels["summary"]}</p>'
+            f'<a href="../index.html#/{ID}">{link}</a></header>'
+            f'{overview(source,english,True)}{blocks}<div class="source-links">{links}</div></article>')
 
 
 def add_assets(root,out):

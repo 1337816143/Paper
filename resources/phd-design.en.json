@@ -1,0 +1,196 @@
+{
+  "title": "Multifunctional farming systems in the tropics: design of three doctoral studies",
+  "summary": "Use diversified production, including agroforestry and crop rotation, to address practical problems in tropical agriculture. Starting in Hainan, the overarching question is how spatial and temporal variability affects initial farm design and the options available for later adjustment. The three studies ask which practices are worth considering in a region, how operators can combine them on a farm, and how to plan and adapt when conditions change. Hainan is the main study area. Other tropical regions are for later extension and testing; reliable recommendations are not assumed where data are missing.",
+  "objectives": [
+    "Mapping spatial heterogeneity and temporal variability in selected farming systems. Developing a methodological framework for adaptive management of multifunctional systems.",
+    "Developing and testing a modelling tool to design adaptive, multifunctional farming systems (F-AMS) by integrating C-AMS and other production activities.",
+    "Optimizing resource allocation (nutrient, water, labour) use in the F-AMS to foster adaptive improvement of system performance."
+  ],
+  "bridge": "Spatial heterogeneity, temporal variability and adaptive management run through all three studies. The three project objectives support them jointly, rather than one objective per study.",
+  "papers": [
+    {
+      "title": "Regional production baseline and screening of diversified systems",
+      "short": "Regional screening",
+      "step": "Document current production and screen suitable crops and combinations",
+      "question": [
+        "How can tropical regions use diversified planting, including agroforestry, to reduce problems such as erosion, nutrient loss and crop heat stress while retaining current land uses and safeguarding major-crop yields? Which combinations can be used, and where?"
+      ],
+      "what": [
+        "Start with reviews and primary studies from the Global South and across the tropics to identify agroforestry arrangements, the conditions under which they work, and evidence of their effects. Then document Hainan’s crops, growing seasons, output and existing combinations, and screen other locally suitable crops and arrangements. Compare cropland-based systems, managed forest or orchard systems, and suitable understory production separately. Exclude natural forests and protected areas where production is prohibited. Where a managed forest has no main agricultural crop, assess it against its existing production objectives and ecological baseline. Examine slopes explicitly: sloping cropland remains cropland, while managed forests and orchards on slopes are assessed by their existing use. For Study 2, identify candidate systems by zone and season, the conditions they require, potential benefits and cases where they should not be recommended. Crop phenology, farming calendars and exposure to hazards can also inform Study 3 scenarios."
+      ],
+      "how": [
+        "Build a regional baseline from current land-use maps, crop and season records, terrain, soils, climate, water supply and existing production records. Use the literature and case studies to document crop combinations and their conditions. Distinguish widespread adoption from evidence of suitability; two crops being individually suitable does not establish that they work together.",
+        "Screen candidates against existing land uses and major-crop production requirements and compare them with current practice in the region. Production of the same major crop can be aggregated within stated spatial and temporal boundaries; additional output of a different companion crop cannot offset a decline in that major crop. Conversion of cropland to managed forest or orchard cannot be used to meet the target. Compare equal total land areas, counting the area occupied by tree strips. Assess cumulative output over the full production cycle and check supply in critical periods separately. Distinguish major-crop yield, major-crop revenue, companion-crop revenue and net returns, and report ecosystem services for which there is evidence."
+      ],
+      "validation": [
+        "Check the reliability of candidates using cases that vary in region, growing season, orchard age or management. Distinguish suitable, conditionally suitable, unsuitable and insufficient evidence. Damao and Baoqian may support local checks, but neither replaces a provincial assessment nor implies complete data access.",
+        "Use appropriate comparisons to assess both production and ecological improvements for each system type. Do not assume every arrangement delivers a net improvement. A non-significant difference alone does not establish that the production requirement was met."
+      ],
+      "confirmed": [
+        "This study owns the regional baseline and screening of alternative crops and combinations. It does not prescribe configurations for individual farms."
+      ],
+      "pending": [
+        "Which crops count as major crops; spatial and temporal production criteria and thresholds; critical supply periods; environmental indicators and their resolution; validation data."
+      ],
+      "history": [
+        {
+          "id": "p1-scale",
+          "topic": "Why farm and Hainan scales were both considered",
+          "text": "The original farm-scale line was retained. A Hainan-scale alternative was prepared because detailed activity data for individual farms were limited. The two ran in parallel; a provincial model was not meant to replace all farm-level research."
+        },
+        {
+          "id": "p1-method",
+          "topic": "Separating the baseline, candidates and comparisons",
+          "text": "The 24 November meeting, documented on 28 November, clarified the distinction between regional screening, farm configuration and dynamic adjustment. It included slopes, orchards, understory production and ecosystem services. By early December, Study 1 explicitly compared current practice with candidate plans and examined major-crop supply and ecosystem services."
+        },
+        {
+          "id": "p1-scope",
+          "topic": "Distinguishing slopes, cropland, managed forests and orchards",
+          "text": "Keep all relevant cropland, managed forests, orchards and slope-based understory production in scope. Safeguarding production and retaining cropland use are preconditions. Evidence that a particular crop combination maintains production is one input to screening."
+        },
+        {
+          "id": "p1-division",
+          "topic": "Why the regional diagnosis belongs to Study 1",
+          "text": "Regional diagnosis was discussed as the first step of Study 2. It was later assigned to Study 1, including current conditions and suitable crops and combinations. Study 2 reuses the screened candidates."
+        },
+        {
+          "id": "p1-purpose",
+          "topic": "What diversified planting does in the study",
+          "text": "The framing shifted from ecological improvement alone to practical agricultural problems and diversification as a means of greener agriculture. Erosion, nutrient loss and heat stress were priorities in the presentation, not exclusive topics for the study."
+        }
+      ]
+    },
+    {
+      "title": "Farm design under different production conditions and business objectives (F-AMS)",
+      "short": "Farm design",
+      "step": "Farm operators compare whole-farm options with F-AMS",
+      "question": [
+        "How can tropical farm operators combine cropping, livestock and other activities to meet different business objectives under different regional and production conditions? The scope includes redesigning existing farms and designing new ones."
+      ],
+      "what": [
+        "Develop and test F-AMS. Candidate options come from Study 1 and existing local practices such as monocropping, rotations and intercropping. C-AMS supplies field-level crop sequences and management options. F-AMS assigns area, scale, timing and resources across fields, orchards or understory production and, where there is a practical basis, livestock, poultry or aquaculture. A region may issue extension recommendations; farm operators choose their own plans. Existing-farm redesign considers orchard age, existing assets and activities that can be changed. New designs consider initial investment and scale. Agroforestry is not required on every farm."
+      ],
+      "how": [
+        "Provide regional crop and combination options, default parameters, seasonal conditions and applicability limits. At farm level, enter fields, existing activities, available water, nutrients, labour, budgets and objectives. Let operators replace defaults with measurements where appropriate. Recorded labour days show what was used; verify how much labour is available in each work period separately. Use weather and other external data only at verifiable spatial and temporal scales, without promising real-time updates for every field and season. Flag missing defaults instead of inventing precise inputs.",
+        "Adapt algorithms, parameters and calculation modules from existing models. Combine field crop sequences, whole-farm activities and shared resources into workable plans. Check land uses, resource limits, work windows and essential activities. Show trade-offs in food security, profitability, resource efficiency, social acceptability and environmental performance for operators and extension staff. A shared business objective need not produce the same recommendation for different regions or farms.",
+        "Proposed feedback: in F-AMS, current output and remaining resources constrain the next period. If whole-farm design reveals sequence conflicts, return the affected fields, periods and resource limits to C-AMS for comparison. If regional accounting is included, aggregate modelled output from adopters and current output from non-adopters for the same crop and supply period. Compare it with an independently specified supply requirement and revisit candidate options if a shortfall appears. Do not treat a few farms as representative of a whole region or allocate production to households. The regional accounting method and adoption rate remain undecided."
+      ],
+      "validation": [
+        "Compare the existing farm, replacement of production techniques while keeping areas and crop periods fixed, and whole-farm redesign. Use real farm businesses where data are available and benchmark against existing whole-farm optimization or crop-sequence methods. Check supply, demand and internal flows by period: for example, a batch of straw cannot be counted in full both as feed and as material returned to the field. Limited farm records do not validate acceptability. Test whether the model reduces infeasible recommendations, whether operators understand the results, and whether better decisions from finer input data justify extra collection and management costs. Regional strategic crop supply can be checked or used as a constraint without prescribing household configurations.",
+        "The FarmSystemDesign website trials are preparatory work, not evidence that F-AMS has been developed or validated."
+      ],
+      "confirmed": [
+        "This study owns farm design and preserves information flows between fields, farms and the region. Starting at regional level, connecting existing functions, or delivering an all-in-one tool does not in itself establish novelty."
+      ],
+      "pending": [
+        "Model interfaces; how crop-sequence and whole-farm modules exchange resource data and indicators; minimum input fields; time resolution for resources; the strongest baseline and usability tests; which other activities to cover."
+      ],
+      "history": [
+        {
+          "id": "p2-data",
+          "topic": "Changes to study boundaries, farm operators and data needs",
+          "text": "An October draft provisionally separated agronomic improvement, harvest labour and adoption, and adjustments after initial plans. Harvest labour later returned to whole-farm resource allocation and adaptation. Link records to the same operator. Consider field fragmentation, who makes decisions, yields and returns, and willingness to adopt. Reuse existing data and give sourced ranges for missing inputs where possible."
+        },
+        {
+          "id": "p2-references",
+          "topic": "From connecting models to adapting their components",
+          "text": "In mid-November, the plan was to use FarmDESIGN for accounting and extend FarmSTEPS to produce plans with several activities. The later plan was to borrow methods from both without assuming that simply connecting them would work. The December outline identified C-AMS as the source of crop sequences and F-AMS as the planned whole-farm design tool."
+        },
+        {
+          "id": "p2-tool",
+          "topic": "Where recommendations are applicable",
+          "text": "The goal of integrating existing functions became a tool that offers feasible plans for specific regions, production conditions and objectives. Operators can override defaults. Tropical extensions should first be tested where data are adequate, not promise an optimum at arbitrary locations."
+        },
+        {
+          "id": "p2-choice",
+          "topic": "From regional allocation to operator choice",
+          "text": "The discussion considered region-wide allocation as well as farm-level choices. Farm operators retained control. Regional extension recommendations and feasible individual farm designs serve different purposes."
+        },
+        {
+          "id": "p2-interface",
+          "topic": "How Study 2 uses regional screening",
+          "text": "Study 1 was assigned the regional baseline and screening of suitable combinations. Study 2 uses that output to design farms within regional constraints while retaining information links and checks across scales."
+        },
+        {
+          "id": "p2-inputs",
+          "topic": "Field data and adoption assumptions",
+          "text": "Location-based defaults remain an application goal. There is no commitment to real-time field-by-season updates. Limit dependence on detailed field-level water and temperature data, daily labour and immediate water supply. Accounting for adoption across households is optional; neither a rate nor a simulation method has been confirmed."
+        }
+      ]
+    },
+    {
+      "title": "Farm planning and loss reduction under hazards and changing operating conditions",
+      "short": "Risk response",
+      "step": "Compare pre-season plans and in-season adjustments",
+      "question": [
+        "When climate hazards or operating conditions change, which production decisions can a tropical farm still adjust to reduce losses? How does pre-season planning affect the room for adjustment?"
+      ],
+      "what": [
+        "Build on the feasible whole-farm plans from Study 2. Investigate both pre-season risk planning and decisions that remain adjustable at warning, impact and recovery stages. Compare concentrated investment, conventional crop diversification and a barbell strategy as initial configurations, without presuming a winner. The barbell strategy combines activities with relatively stable baseline production and some riskier options with higher potential returns. Resource shares, risk definitions and cost accounting remain open. During the season, identify operations, scales or resource allocations that can still be changed at each stage; do not let the model reverse committed actions."
+      ],
+      "how": [
+        "Compare pre-season plans on the same farm, with the same starting resources, budget constraints and evaluation criteria. Compare normal conditions, potentially favourable opportunities and the same shocks. Examine normal-year costs, yields and returns after a shock, the risk of substantial loss, and remaining room to respond, not only mean yield.",
+        "Compare in-season adjustments using the same initial plan, shock and information available at the time. Do not use end-of-season outcomes to make an earlier decision. Hold planted crops, completed operations and irreversible investments fixed. Compare a predefined feasible usual response with reallocating remaining water, nutrients or labour, or rescheduling work. Report additional expenses, yield losses and changes in returns separately. Shock loss = net return without the shock − net return under the same shock with the usual response. Additional net loss avoided = net return with adjustment − net return with the usual response, both under the same shock. Do not subtract costs already included in net returns. Identify when it is too late to adjust and when adjustment is not worthwhile."
+      ],
+      "validation": [
+        "Replay documented historical events or develop scenarios from research and extension materials. Potential scenarios include climate shocks and changes in water supply, labour or markets. Events and samples remain open. Farm records and interviews can establish which actions were feasible and by when; there is no need to wait for another disaster or assemble observed comparisons for every strategy.",
+        "Separate differences in risk attributable to pre-season design from additional loss reduction due to in-season adaptation from the same starting point. Without observed comparable outcomes, report model estimates rather than claiming gains realized on farms."
+      ],
+      "confirmed": [
+        "Keep both hazards and changing operating conditions in scope, without restricting the study to one hazard or village. Regional recommendations for suitable farm configurations are not the purpose of this study."
+      ],
+      "pending": [
+        "Risk categories and resource shares for each strategy, triggers for in-season action, minimum data requirements, reference strategies, years to replay, and loss and cost indicators. Do not invent complementarities between fields when detailed data are absent or assume diversification can withstand every hazard."
+      ],
+      "history": [
+        {
+          "id": "p3-normal",
+          "topic": "Why usual response replaced no adjustment as the reference",
+          "text": "Early discussions considered market windows and post-typhoon decisions and sometimes used no adjustment as the reference. A feasible usual response became the reference so actions operators would already take are not counted as benefits of the model."
+        },
+        {
+          "id": "p3-timing",
+          "topic": "Starting from an existing production plan",
+          "text": "The initial focus was on decisions that could still be changed and potential losses if they were not changed. Historical replay and evidence that decisions were feasible were allowed; a full set of field comparisons after new disasters was not required."
+        },
+        {
+          "id": "p3-preseason",
+          "topic": "Adding pre-season planning and three comparator strategies",
+          "text": "Keep both preparation before the season and adjustments during it. Concentrated investment, conventional diversification and the barbell strategy are comparators, not proven winners or claims of originality. Cases involving operating or weather changes do not replace the overall question."
+        },
+        {
+          "id": "p3-scenarios",
+          "topic": "Separating two sources of loss reduction",
+          "text": "The presentation compared in-season responses under the same plan, shock and information. It separately compared normal costs and post-shock outcomes of different pre-season configurations."
+        }
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "title": "Evaluation criteria and current progress",
+      "paragraphs": [
+        "The five common evaluation dimensions are food security, resource use efficiency, profitability, social acceptability and environmental impact. Select indicators for each study without assuming equal weights in a composite score.",
+        "Study 1: major crops and supply in critical periods, land and inputs, revenues from main and companion crops, net returns, conditions for adoption and ecosystem services.",
+        "Study 2: whole-farm comparison, with emphasis on yields by crop, water and nutrient balances, labour days, cash flow and full-cycle net returns, access to hired labour and equipment, operator choices, and water and fertilizer pressure.",
+        "Study 3: avoided yield loss, duration of supply gaps, response costs and net loss avoided, effects per extra unit of water or labour, and whether labour and equipment can be mobilized in time. Modelled feasibility alone does not show willingness to adopt.",
+        "Progress: the 14 December presentation included 226 location-by-production-arrangement records: 191 core records and 35 cross-region references, covering 126 countries across seven regions. These are not counts of papers, independent trials or adoption. Work is under way to organize data for candidate villages in Hainan. These are not final samples, and F-AMS has not yet been calibrated or empirically validated. Web trials of FarmDESIGN and FarmSTEPS are recorded separately from the planned Study 2 model.",
+        "The project uses four categories and twelve production arrangements:",
+        "A. Crop–tree agroforestry: intercropping during establishment; shade and understory cropping; multistorey commercial gardens and homegardens; trees on cropland; woody fallows and tree–crop sequences.",
+        "B. Silvopastoral systems: forest grazing and pastures with trees; woody fodder.",
+        "C. Agrosilvopastoral systems: concurrent and sequential integration.",
+        "D. Other understory and related activities: forest beekeeping, tree–fish systems and understory edible mushrooms.",
+        "The classification draws on [Nair (1985)](https://doi.org/10.1007/BF00122638); the twelve arrangements are project subdivisions, not Nair’s original categories."
+      ]
+    },
+    {
+      "title": "Prior research and candidate contributions",
+      "paragraphs": [
+        "Potential mechanisms remain to be tested: whether differences in water and temperature within a farm can stagger operations, whether resource peaks are complementary across activities, whether variation in shock impacts across fields spreads risk, and whether combining short and long cycles reduces losses. Do not treat these as established mechanisms or separate innovations without reliable data and comparisons.",
+        "Study 1: [agroforestry priority mapping](https://doi.org/10.1016/j.scitotenv.2022.156185) and [global estimates of tree-cover potential while maintaining production](https://doi.org/10.1186/s13021-024-00268-y) already exist. Examine how retaining land use and safeguarding production of the same major crop changes the set of regional candidates, and whether the framework can identify options for each land system. A new map alone is not a new method.",
+        "Study 2: [FarmDESIGN](https://doi.org/10.1016/j.agsy.2012.03.012) already supports multi-objective whole-farm design. [FarmSTEPS](https://doi.org/10.1007/s13593-026-01097-8) generates whole-farm plans with field-level crop sequences over multiple periods. [ROTAT](https://doi.org/10.1016/S1161-0301(02)00047-3) is among the crop-sequence references. Examine how several production activities, their cycles and actual resource constraints change feasible farm designs, and whether any improvement justifies extra data work. Combining functions does not in itself establish a contribution.",
+        "Study 3: [MUDAS](https://doi.org/10.1016/0169-5150(93)90015-5) already modelled tactical whole-farm responses to seasonal conditions. What remains to test in a tropical operating context is how to distinguish and assess three pre-season configurations, decision deadlines and the effects of in-season adjustment. This is not a claim to be the first to model adaptation."
+      ]
+    }
+  ]
+}

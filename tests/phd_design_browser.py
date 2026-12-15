@@ -34,11 +34,32 @@ def layout(page):
         'els => new Set(els.map(el => el.id)).size === els.length')
 
 
+def check_language(page, static=False):
+    switch = page.locator('.pd-language')
+    article = page.locator('.pd-module')
+    note = page.locator('#note')
+    for mode in ['zh','en','both','zh']:
+        switch.locator('[data-mode="'+mode+'"]').press('Enter')
+        assert article.get_attribute('data-pd-mode') == mode
+        assert switch.locator('[aria-pressed=true]').count() == 1
+        assert page.locator('.pd-revision[open]').count() == 1
+        for part in ['h1', '#p1-question p', '#p2-how p', '#p3-validation p',
+                     '#s4 p', '.pd-aims dd', '#rev-p1-scope-text']:
+            for lang in ['zh','en']:
+                element = article.locator(part+' .pd-'+lang).first
+                assert element.is_visible() == (mode in [lang,'both']), (part,lang,mode)
+        if not static:
+            assert note.input_value() == 'Synthetic design note'
+        layout(page)
+
+
 def run(browser, url):
     source = (ROOT / 'resources/phd-design.json').read_bytes()
     release = json.loads((OUT / 'release.json').read_text())['researchModules']['phdDesign']
     assert release['contentSHA256'] == hashlib.sha256(source).hexdigest()
     assert release['version'] == json.loads(source)['version']
+    assert release['languages'] == ['zh','en','both']
+    assert release['englishSHA256'] == hashlib.sha256((ROOT / 'resources/phd-design.en.json').read_bytes()).hexdigest()
     errors = []
     page = browser.new_page(viewport={'width': 1300, 'height': 900})
     page.on('pageerror', lambda error: errors.append(str(error)))
@@ -91,6 +112,18 @@ def run(browser, url):
     assert page.locator('#note').input_value() == 'Synthetic design note'
     page.goto(url + '#/liang-2022')
     assert page.locator('#note').input_value() == 'Synthetic legacy note'
+    page.goto(url + ROUTE + '/rev-p1-scope')
+    ready(page)
+    check_language(page)
+    page.locator('.pd-language [data-mode="both"]').click()
+    page.reload()
+    ready(page)
+    assert page.locator('.pd-module').get_attribute('data-pd-mode') == 'both'
+    assert page.locator('#rev-p1-scope[open]').count() == 1
+    assert page.locator('#note').input_value() == 'Synthetic design note'
+    page.goto(url + 'read/phd-design.html#rev-p1-scope')
+    assert page.locator('.pd-module').get_attribute('data-pd-mode') == 'both'
+    check_language(page,static=True)
     page.close()
     static = browser.new_page(java_script_enabled=False, viewport={'width': 390, 'height': 844})
     static.goto(url + 'read/phd-design.html')
@@ -105,6 +138,8 @@ def run(browser, url):
     ready(portable)
     layout(portable)
     assert portable.locator('#rev-p1-scope[open]').count() == 1
+    portable.locator('#note').fill('Synthetic design note')
+    check_language(portable)
     portable.close()
     assert not errors, errors
 

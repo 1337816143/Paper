@@ -92,6 +92,8 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Test additive method transfer, old anchors and offline text
         run: python tests/method_transfer_browser.py
+      - name: Check doctoral design languages, anchors and offline reader
+        run: python tests/phd_design_browser.py
       - name: Test research introductions, original annotations and offline text
         run: python tests/research_leads_browser.py
       - name: Test research library and legacy data compatibility

@@ -63,7 +63,7 @@ def main():
     files={f.name:f.read_bytes().decode('utf-8') for f in sorted((ROOT/'examples').iterdir()) if f.is_file() and f.suffix in {'.py','.R','.csv','.md','.json'}}
     for name,text in files.items():(out/'examples'/name).write_bytes(text.encode('utf-8'))
     inputs=sorted([*(ROOT/'content').glob('*.json'),*(ROOT/'src').glob('*'),*(ROOT/'examples').glob('*'),Path(__file__)])
-    inputs.extend([ROOT/'scripts/research_leads.py',ROOT/'scripts/phd_design.py',ROOT/'resources/phd-design.json'])
+    inputs.extend([ROOT/'scripts/research_leads.py',ROOT/'scripts/phd_design.py',ROOT/'resources/phd-design.json',ROOT/'resources/phd-design.en.json'])
     inputs += [ROOT/'scripts/method_transfer.py',ROOT/'resources/method-transfer.json',ROOT/'resources/method-transfer-expanded.json',ROOT/'resources/method-transfer-ditzler.json']
     inputs += sorted((ROOT/'resources/research-leads').rglob('*')) if (ROOT/'resources/research-leads').exists() else []
     digest=hashlib.sha256(b''.join(f.read_bytes() for f in inputs if f.is_file())).hexdigest()[:12]
@@ -113,9 +113,9 @@ def main():
         if d.get('quiz'):body+='</section>'
         if d.get('sources'):body+='<h2>来源与应用</h2>'+''.join('<p><a href="'+i+'.html">'+html.escape(byid[i]['title'])+'</a></p>' for i in d['sources'])
         if d['id']==design['id']:
-            body=static_design(d,phd)
+            body=static_design(d,phd,design)
         page=shell(d['title'],body)
-        if d['id']==design['id']:page=page.replace('</head>','<link rel="stylesheet" href="../phd-design.css"></head>')
+        if d['id']==design['id']:page=page.replace('</head>','<link rel="stylesheet" href="../phd-design.css"><script defer src="../phd-design.js"></script></head>')
         (out/'read'/f'{d["id"]}.html').write_text(page,encoding='utf-8');index.append(f'<p><a href="{d["id"]}.html">{title}</a></p>')
     (out/'read/index.html').write_text(shell('静态目录','<h1>论文与方法全文目录</h1>'+''.join(index)),encoding='utf-8')
     app=(out/'app.js').read_text(encoding='utf-8');base=(out/'index.html').read_text(encoding='utf-8')
@@ -131,7 +131,7 @@ def main():
     (out/'downloads/Paper-Lab-offline.html').write_text(single,encoding='utf-8')
     (out/'data.json').write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
     release={'version':digest,'sourceCommit':a.source_commit,'updated':date,'documents':len(documents),'paperEntries':sum(d['type'] in ('paper','thesis') for d in documents),'methodEntries':sum(d['type']=='method' for d in documents),'externalPDFsCached':False}
-    release['researchModules']={'guides':len(modules),'phdDesign':{k:design[k] for k in ('id','version','updated','records','contentSHA256')}}
+    release['researchModules']={'guides':len(modules),'phdDesign':{k:design[k] for k in ('id','version','updated','records','contentSHA256','englishSHA256','languages')}}
     (out/'release.json').write_text(json.dumps(release,ensure_ascii=False,indent=2),encoding='utf-8')
     asset_paths=sorted('./'+str(f.relative_to(out)).replace('\\','/') for f in out.rglob('*') if f.is_file() and f.name not in {'.nojekyll','data.json'})
     (out/'sw.js').write_text("""'use strict';
