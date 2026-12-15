@@ -201,12 +201,9 @@ def detail_index(zh,en,paper_number):
             yield f'{paper_number}.{number}',n,m
 
 
-def detail_html(zh, en, paper_number, static):
-    if not zh:
-        return ''
+def detail_links(zh, en, paper_number, static):
     def href(key):
         return ('#' if static else '#/'+ID+'/')+key
-    index_id = f'pd-index-p{paper_number}'
     def toc(n, m, position):
         children = ''.join(toc(k,l,position+'.'+str(j)) for j,(k,l) in
                            enumerate(zip(n.get('subsections',[]),m.get('subsections',[]),strict=True),1))
@@ -215,6 +212,41 @@ def detail_html(zh, en, paper_number, static):
         return (f'<li{lead}><a href="{href("pd-section-"+n["id"])}">'
                 f'<span class="pd-position">{position}</span>'
                 f'<span>{pair(n["title"],m["title"],block=True)}</span></a>{sub}</li>')
+    return ''.join(toc(n,m,pos) for pos,n,m in detail_index(zh,en,paper_number))
+
+
+def detail_navigation(source, english, static=False):
+    """The sidebar, mobile contents and static reader reuse body anchors."""
+    groups = []
+    for i,(paper,translated) in enumerate(zip(source['papers'],english['papers'],strict=True)):
+        zh, en = paper.get('detail'), translated.get('detail')
+        if not zh:
+            groups.append('')
+            continue
+        main = sum(n.get('role')!='lead' for n in zh['sections'])
+        subs = sum(len(n.get('subsections',[])) for n in zh['sections'])
+        z = f'{main} 节、{subs} 小节'
+        e = f'{main} sections, {subs} subsections'
+        if static:
+            z = paper['short']+'：'+z
+            e = translated['short']+': '+e
+        groups.append(f'<details class="pd-content-group" data-paper="s{i}"><summary>{pair(z,e,block=True)}</summary>'
+                      f'<ol>{detail_links(zh,en,i+1,static)}</ol></details>')
+    return groups
+
+
+def static_contents(source, english):
+    content = ''.join(detail_navigation(source,english,True))
+    return (f'<nav class="pd-static-contents" aria-label="分节目录 / Detailed contents">'
+            f'<h2>{pair("分节目录","Detailed contents")}</h2>{content}</nav>') if content else ''
+
+
+def detail_html(zh, en, paper_number, static):
+    if not zh:
+        return ''
+    def href(key):
+        return ('#' if static else '#/'+ID+'/')+key
+    index_id = f'pd-index-p{paper_number}'
     def entry(n, m, position, level=4):
         sid = 'pd-section-'+n['id']
         title = pair(n['title'],m['title'],block=True)
@@ -238,7 +270,7 @@ def detail_html(zh, en, paper_number, static):
                 f'<span>{title}</span></a>{state}</h{level}>'
                 +''.join(blocks)+rows+children+back+'</div>')
     sequence = list(detail_index(zh,en,paper_number))
-    index = ''.join(toc(n,m,pos) for pos,n,m in sequence)
+    index = detail_links(zh,en,paper_number,static)
     entries = ''.join(entry(n,m,pos) for pos,n,m in sequence)
     bid = 'pd-intro-p'+str(paper_number)
     return (f'<div class="pd-detail" id="{index_id}"><h3 data-no-terms>'
@@ -441,6 +473,7 @@ def compile_module(root, changes):
     design = dict(id=ID,version=source['version'],updated=source['updated'],contentSHA256=digest,
                   englishSHA256=hashlib.sha256(translation).hexdigest(),languages=('zh','en','both'),
                   records=count,outline=outline,overview=overview(source,english,False), labels=labels,
+                  navigation=detail_navigation(source,english),
                   parts=article(source,english),short=[p['short'] for p in source['papers']])
     return (source,english), [guide,*changes], design
 
@@ -461,7 +494,8 @@ def static_design(guide, sources, design):
             f'<span class="eyebrow">{labels["eyebrow"]}</span><h1>{labels["title"]}</h1>'
             f'<p class="citation">{labels["citation"]}</p><p class="summary">{labels["summary"]}</p>'
             f'<a href="../index.html#/{ID}">{link}</a></header>'
-            f'{overview(source,english,True)}{blocks}<div class="source-links">{links}</div></article>')
+            f'{static_contents(source,english)}{overview(source,english,True)}{blocks}'
+            f'<div class="source-links">{links}</div></article>')
 
 
 def add_assets(root,out):

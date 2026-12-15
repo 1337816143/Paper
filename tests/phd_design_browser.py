@@ -50,6 +50,18 @@ def layout(page):
     assert page.locator('.pd-detail [data-block^=pd-point-]').evaluate_all(
         'rows => rows.every(row => !row.closest("details") && row.getBoundingClientRect().height > 5)')
     assert page.locator('.pd-module .pd-steps a').count() == 3
+    outlines = page.locator('.pd-outline a').evaluate_all(
+        'els => els.map(a=>a.getAttribute("href"))')
+    containers = ['.pd-static-contents'] if page.locator('[data-pd-static]').count() else ['.toc','.mobiletoc']
+    if '.mobiletoc' in containers:
+        assert page.locator('.mobiletoc + .pd-intro').count() == 1
+    for locator in containers:
+        groups = page.locator(locator+' .pd-content-group')
+        assert groups.count() == 3
+        assert groups.locator('a').evaluate_all(
+            'els => els.map(a=>a.getAttribute("href"))') == outlines
+        if locator != '.pd-static-contents':
+            assert page.locator(locator).locator('a[href^="#/phd-design/s"]').count() == 5
     assert page.locator('.pd-module .pd-aims dd').count() == 3
     assert page.locator('.pd-module [id]').evaluate_all(
         'els => new Set(els.map(el => el.id)).size === els.length')
@@ -127,6 +139,21 @@ def run(browser, url):
         page.evaluate("""document.body.classList.toggle('dark');
             document.documentElement.style.setProperty('--body-size','21px')""")
         layout(page)
+    for width, control in [(1300,'.toc'),(390,'.mobiletoc')]:
+        page.set_viewport_size({'width':width,'height':870})
+        page.goto(url+ROUTE)
+        ready(page)
+        if control=='.mobiletoc':
+            page.locator('.mobiletoc > summary').click()
+        group=page.locator(control+' [data-paper="s1"]')
+        group.locator('summary').press('Enter')
+        target=group.locator(':scope > ol > li > ol > li > a').first
+        url_hash=target.get_attribute('href')
+        target.click()
+        ready(page)
+        assert page.evaluate('location.hash') == url_hash
+        assert 0 <= page.locator('#'+url_hash.split('/')[-1]).bounding_box()['y'] <= 245
+        assert group.get_attribute('open') is not None
     page.goto(url + '#/liang-2022')
     page.locator('#note').fill('Synthetic legacy note')
     page.goto(url + ROUTE)
@@ -152,6 +179,12 @@ def run(browser, url):
     layout(static)
     static.locator('#rev-p1-scope summary').click()
     assert static.locator('#rev-p1-scope-text').is_visible()
+    static.locator('.pd-static-contents .pd-content-group summary').first.press('Enter')
+    target = static.locator('.pd-static-contents .pd-content-group a[href^="#pd-section-"]').nth(1)
+    deep_link = target.get_attribute('href')
+    target.click()
+    assert static.evaluate('location.hash') == deep_link
+    assert 0 <= static.locator(deep_link).bounding_box()['y'] <= 245
     static.close()
     portable = browser.new_page(viewport={'width': 390, 'height': 844})
     portable.on('pageerror', lambda error: errors.append(str(error)))
@@ -162,6 +195,15 @@ def run(browser, url):
     assert portable.locator('#rev-p1-scope[open]').count() == 1
     portable.locator('#note').fill('Synthetic design note')
     check_language(portable)
+    portable.locator('.mobiletoc > summary').click()
+    group=portable.locator('.mobiletoc [data-paper="s2"]')
+    group.locator('summary').click()
+    link=group.locator(':scope > ol > li > ol > li > a').first
+    url_hash=link.get_attribute('href')
+    link.click()
+    ready(portable)
+    assert portable.evaluate('location.hash') == url_hash
+    assert portable.locator('#'+url_hash.split('/')[-1]).count() == 1
     portable.close()
     assert not errors, errors
 

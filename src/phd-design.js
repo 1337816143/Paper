@@ -45,6 +45,15 @@
     head.prepend(chooser);
     applyMode();
   }
+  function openCurrentPaper(tocs, target) {
+    const paper = target?.closest('section[id]')?.id;
+    if (!paper) return;
+    for (const toc of tocs) {
+      for (const group of toc?.querySelectorAll('.pd-content-group') || []) {
+        if (group.dataset.paper === paper) group.open = true;
+      }
+    }
+  }
   const staticReader = document.querySelector('[data-pd-static]');
   if (staticReader) {
     languageControl(staticReader,staticReader.querySelector('.articlehead'),true);
@@ -53,6 +62,7 @@
       const target = key ? document.getElementById(key) : null;
       const record = target?.closest('details.pd-revision');
       if (record) record.open = true;
+      openCurrentPaper([staticReader],target);
     };
     openHash();
     window.addEventListener('hashchange',openHash);
@@ -107,8 +117,12 @@
     }
     head.querySelector('.source-links a[href^="read/"]')?.replaceChildren(label('静态正文版','Static reader'));
     head.querySelector('#print')?.replaceChildren(label('打印 / 存为 PDF','Print / save PDF'));
-    head.querySelector('.articletools > span')?.replaceChildren(label('5 节','5 sections'));
+    const main = design.outline?.numberedSections;
+    const sub = design.outline?.subsections;
+    if (main) head.querySelector('.articletools > span')?.replaceChildren(
+      label(main+' 节 · '+sub+' 小节',main+' sections · '+sub+' subsections'));
     const mobileToc = root.querySelector('.mobiletoc');
+    if (mobileToc) intro.before(mobileToc);
     mobileToc?.querySelector('summary')?.replaceChildren(label('本篇目录','Contents'));
     const sidebar = root.parentElement.querySelector(':scope > .toc');
     sidebar?.querySelector('strong')?.replaceChildren(label('本篇目录','Contents'));
@@ -121,7 +135,10 @@
       section.querySelector('.kind').innerHTML = design.labels.kinds[i];
       for (const toc of [mobileToc,sidebar]) {
         const a = toc?.querySelector('a[href="' + entry + '/s' + i + '"]');
-        if (a) a.innerHTML = (i+1) + '. ' + design.labels.titles[i];
+        if (!a) continue;
+        a.innerHTML = (i+1) + '. ' + design.labels.titles[i];
+        // The build emits this tree from the same reviewed body anchors.
+        if (design.navigation?.[i]) a.insertAdjacentHTML('afterend',design.navigation[i]);
       }
       const prose = section.querySelector('.prose');
       prose.innerHTML = content;
@@ -150,6 +167,7 @@
     const anchor = key && document.getElementById(key);
     const section = anchor && root.contains(anchor) ? anchor : null;
     const target = section?.closest('details.pd-revision');
+    openCurrentPaper([mobileToc,sidebar],section);
     const fresh = !Array.isArray(saved) && !history.state?.y;
     if (Array.isArray(saved)) {
       for (const item of all) item.open = saved.includes(item.id);
