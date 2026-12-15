@@ -1,0 +1,1798 @@
+{
+  "schema_version": 1,
+  "source_version": "V3.9.80",
+  "scope": "global-agroforestry",
+  "local_screened": 1789,
+  "readers": 224,
+  "strict_full": 201,
+  "papers": [
+    {
+      "id": "AF-917294FB8D",
+      "title": "Production and cash flow of oil palm intercropping systems an amazonian degraded area",
+      "doi": "10.31413/nativa.v8i1.8073",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.31413/nativa.v8i1.8073"
+    },
+    {
+      "id": "AF-1BC1399868",
+      "title": "Tree islands enhance biodiversity and functioning in oil palm landscapes",
+      "doi": "10.1038/s41586-023-06086-5",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1038/s41586-023-06086-5"
+    },
+    {
+      "id": "AF-9AD0E162BB",
+      "title": "The effects of intercropping of sweet corn and groundnut in immature durian orchard on the biological and economic yield indices",
+      "doi": "原刊未列",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated"
+    },
+    {
+      "id": "AF-CFEFE8F75B",
+      "title": "Shade versus intensification: Trade-off or synergy for profitability in coffee agroforestry systems?",
+      "doi": "10.1016/j.agsy.2023.103814",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.agsy.2023.103814"
+    },
+    {
+      "id": "AF-C161F71E35",
+      "title": "Characterization of cocoa production, income diversification and shade tree management along a climate gradient in Ghana",
+      "doi": "10.1371/journal.pone.0195777",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1371/journal.pone.0195777"
+    },
+    {
+      "id": "AF-FBC61AF873",
+      "title": "Competitive yields in organic and agroforestry cacao cropping systems: results from 15 years of a long-term systems comparison trial in Bolivia",
+      "doi": "10.1007/s13593-025-01073-8",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s13593-025-01073-8"
+    },
+    {
+      "id": "AF-49D1AFC137",
+      "title": "Impact of tree management on coffee and common bean productivity in smallholder agroforestry systems in Uganda",
+      "doi": "10.4314/ujas.v22i2.2",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.4314/ujas.v22i2.2"
+    },
+    {
+      "id": "AF-37528562BD",
+      "title": "Optimizing belowground interactions in young rubber-banana intercropping via partial organic fertilizer substitution: root competition, soil nutrients, and microbial communities",
+      "doi": "10.3389/fpls.2026.1896674",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3389/fpls.2026.1896674"
+    },
+    {
+      "id": "AF-17EDF0CE88",
+      "title": "Do multistrata agroforestry, improved fallow, and woodlot systems enhance agricultural productivity and soil fertility compared to shifting cultivation in tropical drylands?",
+      "doi": "10.1007/s10457-026-01482-y",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-026-01482-y"
+    },
+    {
+      "id": "AF-FE450152E7",
+      "title": "生态胶园构建初期5种种植模式土壤质量综合评价",
+      "doi": "10.16843/j.sswc.2025149",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.16843/j.sswc.2025149"
+    },
+    {
+      "id": "AF-EA75D9B176",
+      "title": "การประเมินความยั่งยืนเชิงเปรียบเทียบระหว่างระบบสวนทุเรียนพื้นเมืองแบบวนเกษตรและสวนทุเรียนผสมเชิงพาณิชย์บริเวณพื้นที่ต้นน้ำ ตำบลบ้านด่านนาขาม จังหวัดอุตรดิตถ์",
+      "doi": "10.14456/jait.2022.2",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.14456/jait.2022.2"
+    },
+    {
+      "id": "AF-AD3DC9203C",
+      "title": "Organized Homegardens Contribute to Micronutrient Intakes and Dietary Diversity of Rural Households in Sri Lanka",
+      "doi": "10.3389/fsufs.2019.00094",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3389/fsufs.2019.00094"
+    },
+    {
+      "id": "AF-A5048EF89A",
+      "title": "Integrated management packages accelerate agroecological recovery and improve the economic viability of degraded coffee systems",
+      "doi": "10.3389/fagro.2026.1824812",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3389/fagro.2026.1824812"
+    },
+    {
+      "id": "AF-EB8218EE58",
+      "title": "Long-term effects of shade and input levels on coffee yields in the Pacific region of Nicaragua",
+      "doi": "10.19182/bft2020.346.a36292",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.19182/bft2020.346.a36292"
+    },
+    {
+      "id": "AF-3EFDD0832D",
+      "title": "Influence of organic sources of nutrients on vanilla (Vanilla planifolia) as an intercrop in coconut garden",
+      "doi": "10.19071/jpc.2016.v44.i2.3102",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.19071/jpc.2016.v44.i2.3102"
+    },
+    {
+      "id": "AF-A61BAE11A6",
+      "title": "Tradeoffs among ecosystem services and microbiome impacts associated with two cover crops for cocoa in South Sulawesi, Indonesia",
+      "doi": "10.1007/s10457-024-01098-0",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-024-01098-0"
+    },
+    {
+      "id": "AF-E7E7517688",
+      "title": "Qualidade do café arábica em sistema agroflorestal de seringueira (Hevea brasiliensis Müell. Arg.) e em monocultivo",
+      "doi": "原刊未列",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated"
+    },
+    {
+      "id": "AF-6791028735",
+      "title": "Determination of raw biomass, yield and income from intercropping models of coffee (Coffea canephora Pierre) compare with perennial trees in tropical climate",
+      "doi": "10.21475/ajcs.20.14.06.p2534",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.21475/ajcs.20.14.06.p2534"
+    },
+    {
+      "id": "AF-8DA7D40F38",
+      "title": "Enhancement of Agroecosystem Multifunctionality by Agroforestry: A Global Quantitative Summary",
+      "doi": "10.1111/gcb.70234",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1111/gcb.70234"
+    },
+    {
+      "id": "AF-6E6E9F4D40",
+      "title": "The impacts of agroforestry interventions on agricultural productivity, ecosystem services, and human well-being in low- and middle-income countries: A systematic review",
+      "doi": "10.1002/cl2.1167",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1002/cl2.1167"
+    },
+    {
+      "id": "AF-4D792A0EEF",
+      "title": "Do European agroforestry systems enhance biodiversity and ecosystem services? A meta-analysis",
+      "doi": "10.1016/j.agee.2016.06.002",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.agee.2016.06.002"
+    },
+    {
+      "id": "AF-9A29B4CA75",
+      "title": "Potential of temperate agroforestry systems to deliver ecosystem services: An evidence map",
+      "doi": "10.1016/j.ecoser.2026.101905",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.ecoser.2026.101905"
+    },
+    {
+      "id": "AF-EB5448B45E",
+      "title": "Cocoa agroforestry systems versus monocultures: a multi-dimensional meta-analysis",
+      "doi": "10.1088/1748-9326/abb053",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1088/1748-9326/abb053"
+    },
+    {
+      "id": "AF-6B28B9ECA8",
+      "title": "Economic outcomes of rubber-based agroforestry systems: a systematic review and narrative synthesis",
+      "doi": "10.1007/s10457-022-00734-x",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-022-00734-x"
+    },
+    {
+      "id": "AF-57A534BF24",
+      "title": "热带地区农林复合系统的主要类型及发展趋势",
+      "doi": "10.15886/j.cnki.rdswxb.20240144",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.15886/j.cnki.rdswxb.20240144"
+    },
+    {
+      "id": "AF-8FABBB76EA",
+      "title": "Selection, genetic parameters, and multi-year stability of cacao yield under agroforestry in Rondônia, Brazil",
+      "doi": "10.1038/s41598-026-56812-y",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1038/s41598-026-56812-y"
+    },
+    {
+      "id": "AF-4129AB4B20",
+      "title": "Microclimate and development of 'Conilon' coffee intercropped with rubber trees",
+      "doi": "10.1590/S0100-204X2014001100006",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1590/S0100-204X2014001100006"
+    },
+    {
+      "id": "AF-82FB73BC9E",
+      "title": "Desempenho econômico-financeiro de sistema agroflorestal na região de Tomé Açu, Pará",
+      "doi": "10.21757/0103-3816.2020v32n3p197-206",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.21757/0103-3816.2020v32n3p197-206"
+    },
+    {
+      "id": "AF-F4AD99154E",
+      "title": "Carbon footprint and carbon stocks in cacao–rubber agroforestry systems in southern Bahia, Brazil",
+      "doi": "10.1007/s10457-026-01533-4",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-026-01533-4"
+    },
+    {
+      "id": "AF-FBAFAEC64C",
+      "title": "Shade tree pruning effects on flowering and cacao yields in different cropping systems in a long-term trial in Bolivia",
+      "doi": "10.1017/S0014479725100124",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1017/S0014479725100124"
+    },
+    {
+      "id": "AF-292EF23E28",
+      "title": "Oil Palm Agroforestry Can Achieve Economic and Environmental Gains as Indicated by Multifunctional Land Equivalent Ratios",
+      "doi": "10.3389/fsufs.2019.00122",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3389/fsufs.2019.00122"
+    },
+    {
+      "id": "AF-B9BBA32C94",
+      "title": "Timber growth, cacao yields, and financial revenues in a long-term experiment of cacao agroforestry systems in northern Honduras",
+      "doi": "10.3389/fsufs.2022.941743",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3389/fsufs.2022.941743"
+    },
+    {
+      "id": "AF-E0CC456B55",
+      "title": "Carbon stocks and yields in smallholder cocoa agroforestry systems along a climatic gradient in Ghana",
+      "doi": "10.1007/s10457-026-01593-6",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-026-01593-6"
+    },
+    {
+      "id": "AF-927D0679C4",
+      "title": "Rubber agroforestry in Thailand provides some biodiversity benefits without reducing yields",
+      "doi": "10.1111/1365-2664.13530",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1111/1365-2664.13530"
+    },
+    {
+      "id": "AF-3B84B98376",
+      "title": "Root Exudates from Areca catechu L. Intercropping System Promote Nutrient Uptake and Sustainable Production of Piper nigrum L.",
+      "doi": "10.3390/agronomy15020355",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/agronomy15020355"
+    },
+    {
+      "id": "AF-273756D031",
+      "title": "Agronomic assessment of three spice plants as understorey crops in oil palm (Elaeis guineensis Jacq.) plantation",
+      "doi": "10.24831/ija.v51i2.47351",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.24831/ija.v51i2.47351"
+    },
+    {
+      "id": "AF-78CDA8621E",
+      "title": "Impact of common shade tree species on microclimate and cocoa growth in agroforestry systems in Ghana",
+      "doi": "10.1007/s10457-024-01029-z",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-024-01029-z"
+    },
+    {
+      "id": "AF-27BF5A28A5",
+      "title": "Ecosystem service bundles associated with agrobiodiversity in agroforestry systems: A case study of two coffee-growing regions of Haiti",
+      "doi": "10.1016/j.ecoser.2025.101782",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.ecoser.2025.101782"
+    },
+    {
+      "id": "AF-962F49CF57",
+      "title": "Transpiration dynamics of Robusta coffee in response to irrigation regime, agroforestry system, and dry season severity",
+      "doi": "10.1007/s10457-026-01540-5",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-026-01540-5"
+    },
+    {
+      "id": "AF-19FBBFD55B",
+      "title": "Ecosystem services in coffee agroforestry: their potential to improve labour efficiency amongst smallholder coffee producers",
+      "doi": "10.1007/s10457-023-00917-0",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-023-00917-0"
+    },
+    {
+      "id": "AF-A643800A53",
+      "title": "Shade Tree Selection in Cocoa Agroforestry: Ghanaian Farmers' Preferences, Ecological Insight and Drivers of Local Ecological Knowledge",
+      "doi": "10.1002/ece3.71685",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1002/ece3.71685"
+    },
+    {
+      "id": "AF-152E206432",
+      "title": "Performance of intercropping corn on mature oil palm plantations on dry land",
+      "doi": "10.36706/jlso.14.1.2025.718",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.36706/jlso.14.1.2025.718"
+    },
+    {
+      "id": "AF-0E6BA347B1",
+      "title": "Evaluación del impacto en la productividad de cultivos de café y cacao con sistemas agroforestales en los departamentos de Amazonas y San Martín, Perú",
+      "doi": "10.7201/earn.2024.01.05",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.7201/earn.2024.01.05"
+    },
+    {
+      "id": "AF-CA1669065F",
+      "title": "Nuevas variedades de cacao seleccionadas en Colombia",
+      "doi": "10.29312/remexca.v14i3.3057",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.29312/remexca.v14i3.3057"
+    },
+    {
+      "id": "AF-210861B084",
+      "title": "Agroforestry's ecological promise: A global meta-analysis reveals context dependence, temporal decline, and policy implications",
+      "doi": "10.1016/j.ecolind.2026.115791",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.ecolind.2026.115791"
+    },
+    {
+      "id": "AF-5745282DDC",
+      "title": "Diversifying tropical agroforestry: High-value understory crops in rubber and coconut systems",
+      "doi": "10.1016/j.agsy.2026.104924",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.agsy.2026.104924"
+    },
+    {
+      "id": "AF-812F258992",
+      "title": "Can agroforestry compete? A scoping review of the economic performance of agroforestry practices in Europe and North America",
+      "doi": "10.1016/j.forpol.2023.102939",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.forpol.2023.102939"
+    },
+    {
+      "id": "AF-1741ECED4F",
+      "title": "Agroforestry is paying off – Economic evaluation of ecosystem services in European landscapes with and without agroforestry systems",
+      "doi": "10.1016/j.ecoser.2019.100896",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.ecoser.2019.100896"
+    },
+    {
+      "id": "AF-E46EC7D080",
+      "title": "Fostering pollination through agroforestry: A global review",
+      "doi": "10.1016/j.agee.2023.108478",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.agee.2023.108478"
+    },
+    {
+      "id": "AF-350CB21BDC",
+      "title": "Assessment of transitory crops in cocoa (Theobroma cacao L) agroforestry in Páez, Boyacá",
+      "doi": "10.22267/rcia.20244101.225",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.22267/rcia.20244101.225"
+    },
+    {
+      "id": "AF-33E385BBAF",
+      "title": "Plant species diversity and livelihood support in traditional peatland agroforestry of Tapung, Kampar, Riau, Indonesia",
+      "doi": "10.54910/sabrao2026.58.4.21",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.54910/sabrao2026.58.4.21"
+    },
+    {
+      "id": "AF-7002BC6FAA",
+      "title": "Assessment of Yield and Agro-physiological Traits of Colocasia esculenta L. Cultivated under Elaeis guineensis jacq. Canopy",
+      "doi": "10.24925/turjaf.v14i5.1305-1312.8421",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.24925/turjaf.v14i5.1305-1312.8421"
+    },
+    {
+      "id": "AF-F97FD9B24B",
+      "title": "Unravelling sustainable intensification in oil-palm agroforestry on the Adja plateau, Benin",
+      "doi": "10.1007/s10457-023-00803-9",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-023-00803-9"
+    },
+    {
+      "id": "AF-E346864D0C",
+      "title": "Shea tree (Vitellaria paradoxa C.F. Gaertn.) agroforestry systems in Northern Ghana: population structure, management of trees and impact of below canopy microclimate",
+      "doi": "10.1007/s10457-024-01019-1",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-024-01019-1"
+    },
+    {
+      "id": "AF-329B2619B0",
+      "title": "Agronomic characteristics and economic performance of cocoa farms in Haiti",
+      "doi": "10.2478/cag-2024-0005",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.2478/cag-2024-0005"
+    },
+    {
+      "id": "AF-9B736544A4",
+      "title": "Breadfruit agroforestry as an effective living-collection model for germplasm conservation and community engagement",
+      "doi": "10.1007/s10457-026-01529-0",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-026-01529-0"
+    },
+    {
+      "id": "AF-244C2A63E2",
+      "title": "Is soil fertility the limiting factor of yield in agroforestry cocoa (Theobroma cacao) in Haiti?",
+      "doi": "",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated"
+    },
+    {
+      "id": "AF-704AA81403",
+      "title": "A global review of agroforestry research and policy directions: Addressing ecological and socioeconomic challenges through systematic review and bibliometric analysis",
+      "doi": "10.1016/j.forpol.2025.103639",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.forpol.2025.103639"
+    },
+    {
+      "id": "AF-49B1F3EF9F",
+      "title": "Effects of dry season supplementation of Calliandra calothyrsus leaf-meal mixed with maize-bran on dairy cattle milk production in the West Usambara Highlands, Tanzania",
+      "doi": "",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated"
+    },
+    {
+      "id": "AF-98D6B6457E",
+      "title": "Evidence on agroforestry practices for climate change adaptation in Africa from a systematic review",
+      "doi": "10.1007/s44274-026-00849-3",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s44274-026-00849-3"
+    },
+    {
+      "id": "AF-98020E6B58",
+      "title": "Agroforestry as a Climate-Smart Economic Strategy: Carbon Benefits, Adaptation Pathways, and Global Evidence from Smallholder Systems",
+      "doi": "10.3390/f17020159",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/f17020159"
+    },
+    {
+      "id": "AF-F762DCEDB2",
+      "title": "Global Bias-Aware Synthesis of Meta-Analyses Reveals Agroforestry's Potential for Improving Soil Health",
+      "doi": "10.1111/gcb.70960",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1111/gcb.70960"
+    },
+    {
+      "id": "AF-F94EB521BC",
+      "title": "Adoption of silvopastoral systems: a comprehensive systematic review and bibliometric analysis of global perspectives and trends",
+      "doi": "10.1007/s10457-026-01521-8",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-026-01521-8"
+    },
+    {
+      "id": "AF-7B0108E5AA",
+      "title": "Silvopastoral systems with native forage species and their impact on milk production and quality: a case study on a farm in the Colombian Amazonian foothills",
+      "doi": "10.1007/s10457-025-01292-8",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-025-01292-8"
+    },
+    {
+      "id": "AF-8DA37C1323",
+      "title": "Agroforestry in Ethiopia: Review of its Role in Enhancing Smallholder Agriculture, Environmental Sustainability, and Adoption Challenges",
+      "doi": "10.2478/jlecol-2025-0014",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.2478/jlecol-2025-0014"
+    },
+    {
+      "id": "AF-B7A01B0E1B",
+      "title": "Livelihoods of small-scale rubber farmers: A comparative study of rubber agroforestry systems and monocropping rubber plots in Southern Thailand",
+      "doi": "10.34044/j.kjss.2019.40.2.09",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.34044/j.kjss.2019.40.2.09"
+    },
+    {
+      "id": "AF-92AECB0DD7",
+      "title": "Habitat selection by an avian predator of insect pests on Jamaican coffee farms",
+      "doi": "10.1016/j.gecco.2023.e02479",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.gecco.2023.e02479"
+    },
+    {
+      "id": "AF-548BA14580",
+      "title": "Effect of land management on the dynamics of natural regeneration of agroforestry Parkland forest tree species: Case study of Vitellaria paradoxa in Southern Mali (West Africa)",
+      "doi": "10.25081/ripb.2018.v8.3657",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.25081/ripb.2018.v8.3657"
+    },
+    {
+      "id": "AF-57F9240B61",
+      "title": "Plant diversity in homegardens and their use value in two villages of Rupandehi District, Western Nepal",
+      "doi": "10.3126/eco.v18i0.9415",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3126/eco.v18i0.9415"
+    },
+    {
+      "id": "AF-A265F15960",
+      "title": "Classification of Mountain Silvopastoral Farming Systems in Walnut Forests of Kyrgyzstan: Determining Opportunities for Sustainable Livelihoods",
+      "doi": "10.3390/agriculture12122004",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/agriculture12122004"
+    },
+    {
+      "id": "AF-1535AC89FD",
+      "title": "Agroforestry Heritage Systems as Agrobiodiversity Hotspots. The Case of the Mountain Oases of Tunisia",
+      "doi": "10.3390/su12104054",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/su12104054"
+    },
+    {
+      "id": "AF-50A6B56FA1",
+      "title": "Milk production, principal composition and economic assessment of Holstein cows in a silvopastoral system with Mexican sunflower and yacon silage as partial concentrate replacement",
+      "doi": "10.1007/s11250-026-05041-6",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s11250-026-05041-6"
+    },
+    {
+      "id": "AF-A519EEC23A",
+      "title": "Ecological and Economic Services Provided by Birds on Jamaican Blue Mountain Coffee Farms",
+      "doi": "10.1111/j.1523-1739.2008.00968.x",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1111/j.1523-1739.2008.00968.x"
+    },
+    {
+      "id": "AF-F4C6B62D04",
+      "title": "Faidherbia albida trees form a natural buffer against millet water stress in agroforestry parklands in Senegal",
+      "doi": "10.25518/1780-4507.20477",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.25518/1780-4507.20477"
+    },
+    {
+      "id": "AF-3710291CD9",
+      "title": "Global agroforestry adoption: A meta-analysis of econometric-based studies",
+      "doi": "10.1007/s10457-026-01516-5",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-026-01516-5"
+    },
+    {
+      "id": "AF-AD7E3CCD32",
+      "title": "Effects of tree presence on forage yield and nutritive value in agroforestry livestock systems: a global systematic review",
+      "doi": "10.1007/s10457-025-01214-8",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-025-01214-8"
+    },
+    {
+      "id": "AF-9886887A38",
+      "title": "Management of Ghana’s modified taungya system: challenges and strategies for improvement",
+      "doi": "10.1007/s10457-016-9946-7",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-016-9946-7"
+    },
+    {
+      "id": "AF-818F5BB75C",
+      "title": "System Mapping of the Production and Value Chain to Explore Beekeeping Potential in Southwest Ethiopia",
+      "doi": "10.3390/insects15020106",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/insects15020106"
+    },
+    {
+      "id": "AF-4821B37D2A",
+      "title": "Effects of Alley Cropping Systems on Soil Erosion and Soil Chemical Properties: Case 2. Mabini site, Philippines",
+      "doi": "10.11248/jsta1957.39.159",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.11248/jsta1957.39.159"
+    },
+    {
+      "id": "AF-21352EB96F",
+      "title": "Impact of conservation agriculture on weed dynamics and maize grain yield in eastern Zambia",
+      "doi": "10.5897/ajar2013.8111",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.5897/ajar2013.8111"
+    },
+    {
+      "id": "AF-D0B04E70F1",
+      "title": "A quantitative study of pollarding process in silvopastoral systems of Northern Zagros, Iran",
+      "doi": "10.5424/fs/2017263-11433",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.5424/fs/2017263-11433"
+    },
+    {
+      "id": "AF-788D3F3979",
+      "title": "Silvofishery as an Ecosystem-Based Solution for Coastal Rehabilitation and Sustainable Aquaculture: Lessons learn from Brebes, Indonesia",
+      "doi": "10.21534/ai.v26i2.202",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.21534/ai.v26i2.202"
+    },
+    {
+      "id": "AF-F8AC2CEA0D",
+      "title": "Silvofishery: In What Mangrove Coverage Condition Can this System Provide Benefits for the Community?",
+      "doi": "10.13189/ujar.2022.100307",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.13189/ujar.2022.100307"
+    },
+    {
+      "id": "AF-F842CF144E",
+      "title": "Isohyet-driven variability in aboveground biomass across agroforestry parklands of Central-southern Niger",
+      "doi": "10.1007/s44415-026-00099-4",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s44415-026-00099-4"
+    },
+    {
+      "id": "AF-54B35AD232",
+      "title": "Factors determining intercropping by rubber smallholders in Sri Lanka: a logit analysis",
+      "doi": "10.1111/j.1574-0862.2003.tb00154.x",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1111/j.1574-0862.2003.tb00154.x"
+    },
+    {
+      "id": "AF-1B133BF1E1",
+      "title": "Biodiversity conservation, food security, and carbon storage potential of local agroforestry practices in the Bird’s Head Region of Papua, Indonesia",
+      "doi": "10.13057/biodiv/d251131",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.13057/biodiv/d251131"
+    },
+    {
+      "id": "AF-BB906197AF",
+      "title": "Assessing Sustainability of Oasis Systems in Southern Tunisia",
+      "doi": "10.3390/agriculture16060653",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/agriculture16060653"
+    },
+    {
+      "id": "AF-BA6F840102",
+      "title": "The importance of agroforestry hay and walnut production in the walnut-fruit forests of southern Kyrgyzstan",
+      "doi": "10.1007/s10457-012-9516-6",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-012-9516-6"
+    },
+    {
+      "id": "AF-667AAC53B9",
+      "title": "Ecological functional diversity predicts nutritional functional diversity in complex agroforests",
+      "doi": "10.1016/j.gfs.2025.100870",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.gfs.2025.100870"
+    },
+    {
+      "id": "AF-EA5D935155",
+      "title": "Diversification–specialisation dynamics in Madagascar’s clove landscapes: the role of rice land availability",
+      "doi": "10.1007/s10457-026-01491-x",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-026-01491-x"
+    },
+    {
+      "id": "AF-05AD66291E",
+      "title": "Agroforestry benefits on dung beetle diversity of the Andean-Chocó region in Ecuador",
+      "doi": "10.7717/peerj.21163",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.7717/peerj.21163"
+    },
+    {
+      "id": "AF-D2B3496FAC",
+      "title": "Agroforestry adoption and its influence on soil quality under smallholder maize production systems in western Kenya",
+      "doi": "10.1371/journal.pone.0313385",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1371/journal.pone.0313385"
+    },
+    {
+      "id": "AF-F32E41AE00",
+      "title": "Agroforestry in Madagascar: past, present, and future",
+      "doi": "10.1007/s10457-024-00975-y",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-024-00975-y"
+    },
+    {
+      "id": "AF-2A8257E0C8",
+      "title": "Contribution of live fences to the ecological integrity of agricultural landscapes",
+      "doi": "10.1016/j.agee.2005.06.011",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.agee.2005.06.011"
+    },
+    {
+      "id": "AF-F86007C584",
+      "title": "Agro-ecological landuse transformation in oasis systems of Al Jabal Al Akhdar, northern Oman",
+      "doi": "10.1038/s41598-021-85515-9",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1038/s41598-021-85515-9"
+    },
+    {
+      "id": "AF-C85D88EB5A",
+      "title": "The price of spice: Ethnic minority livelihoods and cardamom commodity chains in upland northern Vietnam",
+      "doi": "10.1111/j.1467-9493.2009.00376.x",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1111/j.1467-9493.2009.00376.x"
+    },
+    {
+      "id": "AF-DD499A0713",
+      "title": "Cultural landscapes of the Araucaria Forests in the northern plateau of Santa Catarina, Brazil",
+      "doi": "10.1186/s13002-015-0039-x",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1186/s13002-015-0039-x"
+    },
+    {
+      "id": "AF-FE83B035E0",
+      "title": "The Impact of Traditional Silvopastoral System on the Mixed Ombrophilous Forest Remnants",
+      "doi": "10.1590/2179-8087.019217",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1590/2179-8087.019217"
+    },
+    {
+      "id": "AF-D229E043BA",
+      "title": "“Nothing Is Like It Was Before”: The Dynamics between Land-Use and Land-Cover, and Livelihood Strategies in the Northern Vietnam Borderlands",
+      "doi": "10.3390/land4041030",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/land4041030"
+    },
+    {
+      "id": "AF-04C30C6A2E",
+      "title": "Plant Diversity and Conservation Role of Three Indigenous Agroforestry Systems of Southeastern Rift-Valley Landscapes, Ethiopia",
+      "doi": "10.3390/d16010064",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/d16010064"
+    },
+    {
+      "id": "AF-B9913DBC0D",
+      "title": "The role of enset-based homegarden agroforestry in agrobiodiversity conservation and sustainable food production in the semi-arid areas of Dugda Dawa district, southern Ethiopia",
+      "doi": "10.1016/j.jafr.2025.101662",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.jafr.2025.101662"
+    },
+    {
+      "id": "AF-7A543BACD0",
+      "title": "The Adoption of Farmer-managed Natural Regeneration in Dogonkiria, Niger",
+      "doi": "10.1007/s10745-025-00568-y",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10745-025-00568-y"
+    },
+    {
+      "id": "AF-2FE420F9FB",
+      "title": "Growth and yield of maize in Eucalyptus tree alley cropping agroforestry practice in Kafa Zone, Ethiopia",
+      "doi": "10.3897/biorisk.24.183097",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3897/biorisk.24.183097"
+    },
+    {
+      "id": "AF-2C119D12F3",
+      "title": "Shade-Tree Rehabilitation in Vanilla Agroforests is Yield Neutral and May Translate into Landscape-Scale Canopy Cover Gains",
+      "doi": "10.1007/s10021-020-00586-5",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10021-020-00586-5"
+    },
+    {
+      "id": "AF-E4AB86101F",
+      "title": "Indigenous Management Practices to Reduce Pests and Pathogens of Cash Crops in Agroforestry Systems",
+      "doi": "10.1002/ece3.73094",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1002/ece3.73094"
+    },
+    {
+      "id": "AF-70CDA402E0",
+      "title": "Diversity and Activity Patterns of Medium-Sized and Large Terrestrial Mammals in Agroforests of a Peruvian Amazon Rainforest Region",
+      "doi": "10.1002/ece3.71997",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1002/ece3.71997"
+    },
+    {
+      "id": "AF-CF3E75C052",
+      "title": "Assessing the Potential for Agroforestry in Pokhara, Nepal: An Investigation of the Decline of Agricultural Land Use Along a Rural–Urban Gradient and Land Suitability Analysis",
+      "doi": "10.1002/pei3.70148",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1002/pei3.70148"
+    },
+    {
+      "id": "AF-3E4B5A9E1E",
+      "title": "A global dataset of experimental intercropping and agroforestry studies in horticulture",
+      "doi": "10.1038/s41597-023-02831-7",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1038/s41597-023-02831-7"
+    },
+    {
+      "id": "AF-BE24BB15D1",
+      "title": "Effect of different spatial arrangements of Jatropha curcas L. on food crops",
+      "doi": "10.47163/agrociencia.v58i2.3019",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.47163/agrociencia.v58i2.3019"
+    },
+    {
+      "id": "AF-2CA96C0B2C",
+      "title": "The Potential of Cardamom Leaf in the Agroforestry System: Essential Oil Yield and 1.8-Cineol Content",
+      "doi": "10.59465/ijfr.2024.11.1.17-32",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.59465/ijfr.2024.11.1.17-32"
+    },
+    {
+      "id": "AF-015E8322CD",
+      "title": "Quinoa–Olive Agroforestry System Assessment in Semi-Arid Environments: Performance of an Innovative System",
+      "doi": "10.3390/agronomy14030495",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/agronomy14030495"
+    },
+    {
+      "id": "AF-4A867DD91A",
+      "title": "Agro-Ecological Practice for Sustaining Higher Productivity of Fennel Plant Using Alley Cropping System and Endophytic Fungi",
+      "doi": "10.3390/su16125167",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/su16125167"
+    },
+    {
+      "id": "AF-6E8D61B969",
+      "title": "Effects of shade tree legumes on cacao biomass and bean yields after 20 years of intercropping in Ivory Coast",
+      "doi": "10.1017/s0014479724000097",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1017/s0014479724000097"
+    },
+    {
+      "id": "AF-DD6E61ED74",
+      "title": "High-resolution multispectral and RGB dataset from UAV surveys of ten cocoa agroforestry typologies in Côte d’Ivoire",
+      "doi": "10.1016/j.dib.2024.110664",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.dib.2024.110664"
+    },
+    {
+      "id": "AF-7E4EF3D15B",
+      "title": "Economic potentiality of Colocasia esculenta L. under multipurpose tree-based agroforestry systems",
+      "doi": "10.35495/ajab.2021.01.059",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.35495/ajab.2021.01.059"
+    },
+    {
+      "id": "AF-FFD7B05E24",
+      "title": "Influência do manejo da entrelinha do pomar na produtividade da laranjeira-‘Pera’",
+      "doi": "10.1590/s0100-29452012000100019",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1590/s0100-29452012000100019"
+    },
+    {
+      "id": "AF-268EDB7298",
+      "title": "Cultivo de abóbora, suplementada com biofertilizante, em aléias de leguminosas arbóreas",
+      "doi": "10.1590/s0102-053620150000100007",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1590/s0102-053620150000100007"
+    },
+    {
+      "id": "AF-51BDCBF820",
+      "title": "Microclimatic characterization and productivity of coffee plants grown under shade of pigeon pea in Southern Brazil",
+      "doi": "10.1590/s0100-204x2006000500007",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1590/s0100-204x2006000500007"
+    },
+    {
+      "id": "AF-E0F1D6CD21",
+      "title": "The Impacts of Planting Patterns Combined with Irrigation Management Practices on Watermelon Growth, Photosynthesis, and Yield",
+      "doi": "10.3390/plants13101402",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/plants13101402"
+    },
+    {
+      "id": "AF-79EB04C867",
+      "title": "Yield and related traits of three legume crops grown in olive-based agroforestry under an intense drought in the South Mediterranean",
+      "doi": "10.1016/j.sjbs.2023.103597",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.sjbs.2023.103597"
+    },
+    {
+      "id": "AF-67335D1D18",
+      "title": "Apple-Soybean Mixed Stand Increased Fine Root Distribution and Soil Water Content with Reduced Soil Nitrate Nitrogen",
+      "doi": "10.3390/agronomy13020548",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/agronomy13020548"
+    },
+    {
+      "id": "AF-D9CE078C17",
+      "title": "Effects of Different Green Manure Crops on Soil Water, Nitrogen, and Yield: Preliminary Results in an Apple Orchard on the Loess Plateau, China",
+      "doi": "10.3390/agronomy13082009",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/agronomy13082009"
+    },
+    {
+      "id": "AF-1256DA7EF3",
+      "title": "Modeling farmer behavior in adopting agroecological practices using AI tools in shea butter agroforestry systems",
+      "doi": "10.1016/j.heliyon.2024.e40600",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.heliyon.2024.e40600"
+    },
+    {
+      "id": "AF-CC572D928B",
+      "title": "Estimating carbon stocks and woody perennials diversity in cropland agroforestry on three different land ecosystems in Bangladesh",
+      "doi": "10.1186/s13021-024-00288-8",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1186/s13021-024-00288-8"
+    },
+    {
+      "id": "AF-93E711C4F0",
+      "title": "Ethnobotanical study on factors influencing plant composition and traditional knowledge in homegardens of Laifeng Tujia ethnic communities, the hinterland of the Wuling mountain area, central China",
+      "doi": "10.1186/s13002-024-00742-4",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1186/s13002-024-00742-4"
+    },
+    {
+      "id": "AF-245852C36E",
+      "title": "Towards transdisciplinary identification of suitable woody perennials for resilient agro-silvopastoral systems in the Sudano-Sahelian zone of West Africa",
+      "doi": "10.1007/s10457-024-01113-4",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-024-01113-4"
+    },
+    {
+      "id": "AF-B52FA04C05",
+      "title": "Vulnerability to Food Insecurity in a Telecoupled World: Insights From Vanuatu",
+      "doi": "10.3389/fsufs.2022.818586",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3389/fsufs.2022.818586"
+    },
+    {
+      "id": "AF-2AE4B09521",
+      "title": "Post-cyclone resilience of an agroforest-based food system in the Pacific Islands",
+      "doi": "10.1007/s10113-022-01916-0",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10113-022-01916-0"
+    },
+    {
+      "id": "AF-98F86D91B7",
+      "title": "Predictors of tree damage and survival in agroforests after major cyclone disturbance in Fiji",
+      "doi": "10.1007/s10457-024-00970-3",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-024-00970-3"
+    },
+    {
+      "id": "AF-6C2CA16FC7",
+      "title": "Influence of Shade in Cocoa Agroforestry Systems on Physicochemical and Functional Characteristics of Cocoa Beans in Bonon, Central-West Côte d’Ivoire",
+      "doi": "10.1155/2024/1543904",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1155/2024/1543904"
+    },
+    {
+      "id": "AF-62672B3DD8",
+      "title": "Effect of Agroforestry and Cocoa-Producing Geographical Origin on the Sensory Profile of Beans and Chocolates in the Climate Change Context in Côte d’Ivoire",
+      "doi": "10.3390/foods14244321",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/foods14244321"
+    },
+    {
+      "id": "AF-0DA7165702",
+      "title": "Organic Vanilla Production in Mexico: Current Status, Challenges, and Perspectives",
+      "doi": "10.3390/plants14243772",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/plants14243772"
+    },
+    {
+      "id": "AF-3DD1B42E20",
+      "title": "Multistoried woodlot based agroforestry system for improved resource utilization and incomes for farmer",
+      "doi": "10.1016/j.heliyon.2024.e36096",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.heliyon.2024.e36096"
+    },
+    {
+      "id": "AF-006C580D57",
+      "title": "Nutritive value and condensed tannins of tree legumes in silvopasture systems",
+      "doi": "10.1038/s41598-024-68563-9",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1038/s41598-024-68563-9"
+    },
+    {
+      "id": "AF-D0A2274560",
+      "title": "The Performances of Adlay (Coix lacryma-jobi L.) As Component of Agroforestry on Teak (Tectona grandis L.f.) Plantation",
+      "doi": "10.21315/tlsr2024.35.2.5",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.21315/tlsr2024.35.2.5"
+    },
+    {
+      "id": "AF-FBFABF2E51",
+      "title": "Low-emissions and profitable cocoa through moderate-shade agroforestry: Insights from Ghana",
+      "doi": "10.1016/j.agee.2024.108961",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.agee.2024.108961"
+    },
+    {
+      "id": "AF-317D15751B",
+      "title": "Silvopastoral systems for offsetting livestock emissions in the tropics: a case study of a dairy farm in Costa Rica",
+      "doi": "10.1007/s13593-022-00834-z",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s13593-022-00834-z"
+    },
+    {
+      "id": "AF-8D95C92B61",
+      "title": "Late Stages of Tropical Silvopastoral System: An Opportunity to Maximise Forage and Animal Production",
+      "doi": "10.1111/gfs.70010",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1111/gfs.70010"
+    },
+    {
+      "id": "AF-04B3DC1B2D",
+      "title": "Agroforestry olive orchards for soil organic carbon storage: Case of Saiss, Morocco",
+      "doi": "10.1016/j.heliyon.2023.e22910",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.heliyon.2023.e22910"
+    },
+    {
+      "id": "AF-78A5B68C24",
+      "title": "Rural-urban transformation shapes oasis agriculture in Morocco’s High Atlas Mountains",
+      "doi": "10.1038/s41598-024-81569-7",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1038/s41598-024-81569-7"
+    },
+    {
+      "id": "AF-F24F9C9306",
+      "title": "Drivers of cocoa yield and growth in young monoculture and agroforestry systems",
+      "doi": "10.1016/j.agsy.2024.104044",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.agsy.2024.104044"
+    },
+    {
+      "id": "AF-26BDAD8D87",
+      "title": "Intercropping Gramineae Herbage in Semiarid Jujube Cultivar ‘LingwuChangzao’ (Ziziphus jujuba Mill. cv. LingwuChangzao) Orchard Improves Productivity, Plant Nutritional Quality, and Soil Quality",
+      "doi": "10.3390/horticulturae8090834",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/horticulturae8090834"
+    },
+    {
+      "id": "AF-422D9C0FCF",
+      "title": "Produtividade do cafeeiro Mundo Novo enxertado e submetido à adubação verde antes e após recepa da lavoura",
+      "doi": "10.1590/s0006-87052006000100015",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1590/s0006-87052006000100015"
+    },
+    {
+      "id": "AF-8B1C521FD2",
+      "title": "Intercropping Competition between Apple Trees and Crops in Agroforestry Systems on the Loess Plateau of China",
+      "doi": "10.1371/journal.pone.0070739",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1371/journal.pone.0070739"
+    },
+    {
+      "id": "AF-B7A535C5B4",
+      "title": "Sistemas de produção de feijão intercalado com cafeeiro adensado em período de formação ou após recepa",
+      "doi": "10.1590/s0034-737x2010000300015",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1590/s0034-737x2010000300015"
+    },
+    {
+      "id": "AF-E1749E870E",
+      "title": "Crescimento de milheto e guandu, desempenho de plantas cítricas e propriedades físicas do solo escarificado em um pomar",
+      "doi": "10.1590/s0100-06832008000400005",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1590/s0100-06832008000400005"
+    },
+    {
+      "id": "AF-BAEB4942EE",
+      "title": "Smallholder cocoa agroforestry systems; is increased yield worth the labour and capital inputs?",
+      "doi": "10.1016/j.agsy.2021.103350",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.agsy.2021.103350"
+    },
+    {
+      "id": "AF-43F8C5A622",
+      "title": "Climate change mitigation and adaptation in Cameroon through cocoa and coffee-based agroforestry systems",
+      "doi": "10.1007/s44415-025-00008-1",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s44415-025-00008-1"
+    },
+    {
+      "id": "AF-02DE2AA6F5",
+      "title": "Root architecture, root biomass and nutrient cycling in a mixed-species agroforestry system",
+      "doi": "10.1002/ldr.4832",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1002/ldr.4832"
+    },
+    {
+      "id": "AF-0658409BC0",
+      "title": "Microclimatic and Anthropogenic Drivers of Insect Biodiversity in Rubber-Based Agroforestry Systems",
+      "doi": "10.3390/insects17020195",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/insects17020195"
+    },
+    {
+      "id": "AF-6091FBC548",
+      "title": "我国热带地区胶—茶—鸡农林复合系统物质循环研究",
+      "doi": "10.11849/zrzyxb.2000.01.011",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.11849/zrzyxb.2000.01.011"
+    },
+    {
+      "id": "AF-DB8A88D09B",
+      "title": "海南半干旱地区芒果间作柱花草及作物效益初探",
+      "doi": "10.11733/j.issn.1007-0435.2003.04.016",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.11733/j.issn.1007-0435.2003.04.016"
+    },
+    {
+      "id": "AF-4572593144",
+      "title": "Peningkatan Pertumbuhan dan Hasil Karet Melalui Sistem Tumpang Sari Berbasis Karet",
+      "doi": "10.59465/jpht.v17i1.815",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.59465/jpht.v17i1.815"
+    },
+    {
+      "id": "AF-74012FBC71",
+      "title": "Technology refinement of rubber/banana intercropping using a farmer participatory approach",
+      "doi": "10.4038/tare.v6i0.5444",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.4038/tare.v6i0.5444"
+    },
+    {
+      "id": "AF-74061EE8D8",
+      "title": "Impact of crop combination and nutrient management on productivity, profitability, and soil health in a coconut-based multistoried cropping system in Kerala, India",
+      "doi": "10.3389/fsufs.2025.1605962",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3389/fsufs.2025.1605962"
+    },
+    {
+      "id": "AF-0D1197A60C",
+      "title": "Quantification des stocks de carbone dans des systèmes agro-sylvopastoraux et sylvopastoraux de deux zones agroécologiques du Bénin",
+      "doi": "10.4314/ijbcs.v17i6.8",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.4314/ijbcs.v17i6.8"
+    },
+    {
+      "id": "AF-97BB8CAE5A",
+      "title": "Landscape and management influences on smallholder agroforestry yields show shifts during a climate shock",
+      "doi": "10.1016/j.agee.2024.108930",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.agee.2024.108930"
+    },
+    {
+      "id": "AF-3528C3DEB2",
+      "title": "Integrated crop-livestock-forest systems: a path to improved agro-economic performance in the Brazilian Amazon and Cerrado",
+      "doi": "10.3389/fsufs.2025.1518747",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3389/fsufs.2025.1518747"
+    },
+    {
+      "id": "AF-479DC92C36",
+      "title": "Agronomic performance of cocoa production type systems in Colombia",
+      "doi": "10.1371/journal.pone.0337624",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1371/journal.pone.0337624"
+    },
+    {
+      "id": "AF-6682205AB0",
+      "title": "Enhancing the understanding of carbon storage based on Pentaclethra macrophylla Benth. and Acacia auriculiformis A. Cunn. agroforestry system in Congo Basin",
+      "doi": "10.1186/s13021-025-00378-1",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1186/s13021-025-00378-1"
+    },
+    {
+      "id": "AF-BB9EFA3ABF",
+      "title": "Integrated livestock-forestry systems alter botanical composition, forage production, and animal performance in subtropical pasture-based systems",
+      "doi": "10.1590/1983-40632026v5686440",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1590/1983-40632026v5686440"
+    },
+    {
+      "id": "AF-FC1F1C4DD2",
+      "title": "Khía cạnh kỹ thuật và hiệu quả kinh tế của mô hình nuôi tôm-rừng ở huyện Năm Căn, tỉnh Cà Mau",
+      "doi": "10.15625/1859-3097/16/1/6247",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.15625/1859-3097/16/1/6247"
+    },
+    {
+      "id": "AF-FA2FFFC8BE",
+      "title": "Influence of Socio-Technological Factors on Smallholder Farmers’ Choices of Agroforestry Technologies in the Eastern Highlands of Uganda",
+      "doi": "10.1007/s11842-021-09483-8",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s11842-021-09483-8"
+    },
+    {
+      "id": "AF-F400760D1E",
+      "title": "Silvopastoral system with Eucalyptus as a strategy for mitigating the effects of climate change on Brazilian pasturelands",
+      "doi": "10.1590/0001-3765202020180425",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1590/0001-3765202020180425"
+    },
+    {
+      "id": "AF-F437F5567B",
+      "title": "Combined effect of trees and soil fertility management practices on millet yields in the Sahel",
+      "doi": "10.1007/s10457-021-00624-8",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-021-00624-8"
+    },
+    {
+      "id": "AF-CB539E264C",
+      "title": "How far does the tree affect the crop in agroforestry? New spatial analysis methods in a Faidherbia parkland",
+      "doi": "10.1016/j.agee.2020.106928",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.agee.2020.106928"
+    },
+    {
+      "id": "AF-A733A50F5A",
+      "title": "Increase in Milk Yield from Cows through Improvement of Forage Production Using the N2-Fixing Legume Leucaena leucocephala in a Silvopastoral System",
+      "doi": "10.3390/ani10040734",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/ani10040734"
+    },
+    {
+      "id": "AF-6254BE2C4C",
+      "title": "Differential response to tree fallows in rotational woodlot systems in semi-arid Tanzania: Post-fallow maize yield, nutrient uptake, and soil nutrients",
+      "doi": "10.1016/j.agee.2007.11.007",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.agee.2007.11.007"
+    },
+    {
+      "id": "AF-9FCDE0F034",
+      "title": "Patterns of shade plant diversity in four agroforestry systems across Central America: a meta-analysis",
+      "doi": "10.1038/s41598-023-35578-7",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1038/s41598-023-35578-7"
+    },
+    {
+      "id": "AF-EE9CD83F14",
+      "title": "How cereal acclimatation under tree canopy affects grain production in Mediterranean agroforestry systems",
+      "doi": "10.1007/s10457-026-01435-5",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-026-01435-5"
+    },
+    {
+      "id": "AF-B35AF63E7E",
+      "title": "Unveiling woody species diversity and carbon storage potential of agroforestry systems in Southeast Ethiopia",
+      "doi": "10.1186/s13717-026-00672-x",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1186/s13717-026-00672-x"
+    },
+    {
+      "id": "AF-D6F6BEA8A2",
+      "title": "Silvopastoral systems with wild sunflower (Tithonia diversifolia (Hemsl.) A. Gray) and lipid supplementation: a strategy to improve the fatty acid profile of milk in dairy livestock systems",
+      "doi": "10.1007/s10457-025-01195-8",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-025-01195-8"
+    },
+    {
+      "id": "AF-C2C25BD771",
+      "title": "Effects of functional diversity on ecosystem services in cocoa agroforestry systems in Costa Rica",
+      "doi": "10.3389/fsufs.2024.1507555",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3389/fsufs.2024.1507555"
+    },
+    {
+      "id": "AF-533D19B0B5",
+      "title": "Enablers and barriers to adoption of sustainable silvopastoral practices for livestock production in Colombia",
+      "doi": "10.3389/fsufs.2025.1600091",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3389/fsufs.2025.1600091"
+    },
+    {
+      "id": "AF-7C83A65E7E",
+      "title": "The agroforestry myth of sustainable cacao production: evidence from Madre de Dios, Peru",
+      "doi": "10.1007/s10457-026-01518-3",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-026-01518-3"
+    },
+    {
+      "id": "AF-E7CE9B6637",
+      "title": "Nutrition of Shade-Grown Coffee Plantations with Inorganic Fertilizers in Oaxaca, Mexico",
+      "doi": "10.3390/plants15081210",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/plants15081210"
+    },
+    {
+      "id": "AF-02B6EDD360",
+      "title": "Leaf Traits, Yield Components, and Seed Quality of Paeonia ostii Across Contrasting Understory Positions in a Pecan-Based Agroforestry System",
+      "doi": "10.3390/plants15182875",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/plants15182875"
+    },
+    {
+      "id": "AF-3F441F7D3F",
+      "title": "Screenhouse-based shade-tolerance assessments of coffee and bean varieties, and cover crops, to optimize multi-strata intercropping in African smallholder systems",
+      "doi": "10.3389/fagro.2026.1775355",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3389/fagro.2026.1775355"
+    },
+    {
+      "id": "AF-D9E85445F8",
+      "title": "Allometric models to estimate aboveground biomass of Pinus tecunumanii shade trees growing in agroforestry coffee systems",
+      "doi": "10.1007/s10457-026-01648-8",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-026-01648-8"
+    },
+    {
+      "id": "AF-BE9EC874AE",
+      "title": "Influence of cacao management on tree diversity, carbon stocks and soil properties in the cabruca agroecosystem: a case study in land reform settlements in southern Bahia, Brazil",
+      "doi": "10.1007/s10457-026-01477-9",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-026-01477-9"
+    },
+    {
+      "id": "AF-F72932A0E8",
+      "title": "Nuts about trees? Tree quantity, species richness, and key species in smallholder agroforestry systems and their associations with groundnut (Arachis hypogaea) yields in Senegal",
+      "doi": "10.1007/s10457-025-01226-4",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-025-01226-4"
+    },
+    {
+      "id": "AF-B019D69F8D",
+      "title": "Epiphytes Distribution and Yield of Cocoa Trees Under Shade and Full Sun Conditions",
+      "doi": "10.3390/conservation6030078",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/conservation6030078"
+    },
+    {
+      "id": "AF-CDC66D1E15",
+      "title": "Biomass Decomposition in Cacao-Based Agroforestry Systems",
+      "doi": "10.3390/su18126175",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/su18126175"
+    },
+    {
+      "id": "AF-434CB2E629",
+      "title": "Topographic modulation of soil functional indicators in shaded coffee agroforestry systems: a multivariate and network-based approach",
+      "doi": "10.1038/s41598-026-37724-3",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1038/s41598-026-37724-3"
+    },
+    {
+      "id": "AF-4603EB02AD",
+      "title": "Designing perennial crop-based agroforestry systems: specificities, challenges, and opportunities",
+      "doi": "10.1007/s10457-026-01532-5",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-026-01532-5"
+    },
+    {
+      "id": "AF-8478CADAE4",
+      "title": "Carbon Storage in Coffee Agroforestry Systems: Role of Native and Introduced Shade Trees in the Central Peruvian Amazon",
+      "doi": "10.3390/agriculture15131415",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/agriculture15131415"
+    },
+    {
+      "id": "AF-77047AB287",
+      "title": "Contrasted effects of shade tree legumes on soil organic carbon stock and carbon balance in 20-year cacao agroforestry, Ivory Coast",
+      "doi": "10.1016/j.geodrs.2024.e00807",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.geodrs.2024.e00807"
+    },
+    {
+      "id": "AF-2CB321A186",
+      "title": "Drivers of farmer-managed natural regeneration in the Sahel. Lessons for restoration",
+      "doi": "10.1038/s41598-020-70746-z",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1038/s41598-020-70746-z"
+    },
+    {
+      "id": "AF-1BDA37E79E",
+      "title": "Comparative assessment of agroforestry performances between pea and barley intercropping with olive tree under Mediterranean conditions",
+      "doi": "10.1007/s10457-023-00933-0",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-023-00933-0"
+    },
+    {
+      "id": "AF-69D557018F",
+      "title": "Meta-analysis shows overall benefits of cattle silvopastoral systems for biodiversity in fragmented forest landscapes",
+      "doi": "10.1002/eap.70255",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1002/eap.70255"
+    },
+    {
+      "id": "AF-D696188C30",
+      "title": "Agroforestry enhances biological activity, diversity and soil-based ecosystem functions in mountain agroecosystems of Latin America: A meta-analysis",
+      "doi": "10.1111/gcb.17036",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1111/gcb.17036"
+    },
+    {
+      "id": "AF-3A8BF7115B",
+      "title": "Effects of light intensity on the Panax quinquefolius L. growth and soil microbial communities under reduced light spatial heterogeneity: an application to agroforestry systems",
+      "doi": "10.1186/s12870-026-09315-x",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1186/s12870-026-09315-x"
+    },
+    {
+      "id": "AF-C57D4B4ABD",
+      "title": "Decomposition and nutrient release from leaves of some common agroforestry tree/shrub species of Sudano-Sahelian West Africa",
+      "doi": "10.1038/s41598-025-29117-9",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1038/s41598-025-29117-9"
+    },
+    {
+      "id": "AF-873BDA4AC4",
+      "title": "Agroforestry protects arable crops from climate shock during critical early-season phenological stages",
+      "doi": "10.1007/s13593-026-01129-3",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s13593-026-01129-3"
+    },
+    {
+      "id": "AF-4C0C6CCFDD",
+      "title": "Soil property variations related to homegarden agroforestry and wheat monocropping across slope positions in central Ethiopia",
+      "doi": "10.1038/s41598-026-68766-2",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1038/s41598-026-68766-2"
+    },
+    {
+      "id": "AF-D49A38A7BD",
+      "title": "Spatial assessment of soil health in a rubber–oil palm agroforestry system",
+      "doi": "10.1017/s0014479726100283",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1017/s0014479726100283"
+    },
+    {
+      "id": "AF-5F43A0BF86",
+      "title": "Effects of cultivation duration on soil organic carbon components, bacterial communities, metabolites and bamboo growth in the Phyllostachys edulis– Ganoderma lucidum agroforestry systems",
+      "doi": "10.3389/fpls.2026.1917212",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3389/fpls.2026.1917212"
+    },
+    {
+      "id": "AF-29150010F0",
+      "title": "Coffee-rubber agroforestry mitigates soil physical degradation in Brazilian sandy Oxisols",
+      "doi": "10.1590/1807-1929/agriambi.v30n10e303782",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1590/1807-1929/agriambi.v30n10e303782"
+    },
+    {
+      "id": "AF-A33B7ABD15",
+      "title": "Changes in Microclimate and Arabica Coffee Quality when Intercropped with Macadamia",
+      "doi": "10.25186/.v21i.2481",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.25186/.v21i.2481"
+    },
+    {
+      "id": "AF-13AB3DE36F",
+      "title": "Computer vision reveals flower visitor interactions are mediated by agroforestry management, driving cocoa yield",
+      "doi": "10.1038/s43247-026-03794-4",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1038/s43247-026-03794-4"
+    },
+    {
+      "id": "AF-187796797C",
+      "title": "Plant diversity, stand age, and household wealth status are associated with soil organic carbon stocks in shaded coffee agroforestry and khat (Catha edulis Forsk) monocropping systems in Ethiopia",
+      "doi": "10.1007/s43621-026-05169-3",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s43621-026-05169-3"
+    },
+    {
+      "id": "AF-CBDAD9195D",
+      "title": "Tangible and intangible economic benefits of intercropping in gamhar-based agrisilvicultural systems in Eastern Plateau India",
+      "doi": "10.3389/fsufs.2026.1851652",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3389/fsufs.2026.1851652"
+    },
+    {
+      "id": "AF-0332039FC7",
+      "title": "Comparative analysis of soil physicochemical properties under Melia composita- and Populus deltoides-based agroforestry systems and monoculture cropping",
+      "doi": "10.3389/fagro.2026.1820790",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3389/fagro.2026.1820790"
+    },
+    {
+      "id": "AF-5A384A8E6D",
+      "title": "Long-term on-farm assessment of diversified farming systems: productivity, soil carbon sequestration, and microbial functioning in Central India",
+      "doi": "10.3389/fsufs.2026.1805528",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3389/fsufs.2026.1805528"
+    },
+    {
+      "id": "AF-A888EAAB02",
+      "title": "Economic valuation of ecosystem services in agriculture and agroforestry: A meta-analysis",
+      "doi": "10.1371/journal.pone.0360792",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1371/journal.pone.0360792"
+    },
+    {
+      "id": "AF-0C8F260978",
+      "title": "Optimizing crop types in temperate alley-cropping agroforestry depends on tree age",
+      "doi": "10.1007/s13593-026-01149-z",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s13593-026-01149-z"
+    },
+    {
+      "id": "AF-58123AF9CB",
+      "title": "CacaoFIT: the network of cacao field trials in Latin America and its contribution to sustainable cacao farming in the region",
+      "doi": "10.3389/fsufs.2024.1370275",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3389/fsufs.2024.1370275"
+    },
+    {
+      "id": "AF-518437AFEE",
+      "title": "Socio-Economic and Environmental Benefits of Agroforestry and Its Multilevel Barriers to Adoption: A Systematic Review",
+      "doi": "10.3390/su18010005",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/su18010005"
+    },
+    {
+      "id": "AF-D9F987CE1F",
+      "title": "Carbon payment strategies in coffee agroforests shape climate and biodiversity outcomes",
+      "doi": "10.1038/s43247-025-02574-w",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1038/s43247-025-02574-w"
+    },
+    {
+      "id": "AF-D13DE0B49A",
+      "title": "Mapping climate change impacts on cocoa agroforestry systems in Cameroon to mitigate future deforestation",
+      "doi": "10.1007/s13593-025-01042-1",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s13593-025-01042-1"
+    },
+    {
+      "id": "AF-98E92417FB",
+      "title": "Unsung climate guardians: The overlooked role of remnant and spontaneous trees in carbon stocks and gains from tree growth in West African cocoa fields",
+      "doi": "10.1371/journal.pone.0328763",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1371/journal.pone.0328763"
+    },
+    {
+      "id": "AF-04D9C61153",
+      "title": "Cacao stand rehabilitation practices affect long-term cocoa production in agroforestry systems in Cameroon",
+      "doi": "10.1007/s10457-025-01285-7",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-025-01285-7"
+    },
+    {
+      "id": "AF-4DD0266749",
+      "title": "Dynamics of soil organic carbon pools following conversion of savannah to cocoa agroforestry systems in the Centre region of Cameroon",
+      "doi": "10.1016/j.geodrs.2024.e00758",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.geodrs.2024.e00758"
+    },
+    {
+      "id": "AF-3F24908BF1",
+      "title": "Infrared thermography reveals agroforestry systems mitigate soil thermal stress in coffee cultivation",
+      "doi": "10.1007/s10457-026-01536-1",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-026-01536-1"
+    },
+    {
+      "id": "AF-DE981ACE58",
+      "title": "Soil carbon stocks and origin under different cacao agroforestry systems in Southern Bahia, Brazil",
+      "doi": "10.1016/j.agee.2016.01.022",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1016/j.agee.2016.01.022"
+    },
+    {
+      "id": "AF-0543EE27BA",
+      "title": "Incorporating soil carbon into economic assessments increases the profitability of cacao agroforestry systems",
+      "doi": "10.1590/1678-992X-2025-0114",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1590/1678-992X-2025-0114"
+    },
+    {
+      "id": "AF-979AFE3F15",
+      "title": "Farm Rejuvenation-Induced Changes in Tree Spatial Pattern and Live Biomass Species of Cocoa Agroforests in Central Cameroon: Insights for Tree Conservation Incentives in Cocoa Landscapes",
+      "doi": "10.3390/su13158483",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/su13158483"
+    },
+    {
+      "id": "AF-01E0C7CFA0",
+      "title": "Integrating local and landscape management promotes biodiversity, multifunctionality and yields in tropical agroforests",
+      "doi": "10.1038/s43247-026-04141-3",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1038/s43247-026-04141-3"
+    },
+    {
+      "id": "AF-9CCFDEE5EB",
+      "title": "Precision agriculture applied to coffee cultivation in agroforestry systems",
+      "doi": "10.1007/s10457-026-01651-z",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-026-01651-z"
+    },
+    {
+      "id": "AF-1033980DDD",
+      "title": "Canopy shade in agroforestry regulates source–sink balance and green bean quality of Coffea arabica L. as an adaptive strategy to climate extremes",
+      "doi": "10.1007/s10725-026-01473-0",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10725-026-01473-0"
+    },
+    {
+      "id": "AF-14F59B65C7",
+      "title": "Carbon sequestration potential of coconut-based intercropping systems under humid tropical conditions of Kerala, India",
+      "doi": "10.58993/ijh/2026.83.2.13",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.58993/ijh/2026.83.2.13"
+    },
+    {
+      "id": "AF-6F172CAA79",
+      "title": "Intercropping with Peanut Promoted the Root Growth of Young Coconut and Improved the Soil Quality",
+      "doi": "10.3390/agriculture16192082",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.3390/agriculture16192082"
+    },
+    {
+      "id": "AF-004D71E221",
+      "title": "Silvopastoral system versus unwooded pastures: changing the mindset to combine animal welfare and profitable performance in cattle farming",
+      "doi": "10.1007/s10457-026-01442-6",
+      "local_acceptance": "strict_full",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-026-01442-6"
+    },
+    {
+      "id": "AF-9B25D51C0F",
+      "title": "Trade-off between yield and carbon storage in Nepali coffee agroforestry",
+      "doi": "10.1007/s10457-026-01432-8",
+      "local_acceptance": "other_reading",
+      "pages_status": "not_migrated",
+      "doi_url": "https://doi.org/10.1007/s10457-026-01432-8"
+    }
+  ]
+}
