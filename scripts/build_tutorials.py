@@ -3,6 +3,7 @@
 from pathlib import Path
 from datetime import datetime,timezone,timedelta
 import argparse,hashlib,html,json,re,shutil,struct,subprocess,zipfile,zlib
+from phd_design import compile_module, static_design, add_assets
 from research_leads import load_research_leads,static_lead_html
 from method_transfer import load_method_transfers,static_transfer_html,static_source_notice
 ROOT=Path(__file__).resolve().parents[1]
@@ -36,11 +37,17 @@ def main():
     for name in ('papers','dong-2026','methods','navigation','session-log','reading-proof-workflow','xu-thesis-chapter4','research-planning-v53','sampling-v53','indicator-audit-v53','method-ledgers-v54','paper-ledgers-v54','dong-2026-ledger','research-library-v55','thesis-evidence-v552','exemplar-transfer-v553','explanation-roadmap-v553','liang-2023-context-v554','interactive-research-v554','rda-walkthrough-v555','q-walkthrough-v556','wholefarm-balance-v557'):
         file=ROOT/'content'/f'{name}.json'
         if file.exists():documents+=json.loads(file.read_text(encoding='utf-8'))
-    byid={d['id']:d for d in documents}
-    if len(byid)!=len(documents):raise ValueError('Duplicate content ID')
+    # Published reading corpus and research modules have independent releases.
+    # Keep original documents and their annotation order intact.
+    module_logs=[d for d in documents if d.get('module')]
+    documents=[d for d in documents if not d.get('module')]
+    phd,modules,design=compile_module(ROOT,module_logs)
+    corpus=documents+modules
+    byid={d['id']:d for d in corpus}
+    if len(byid)!=len(corpus):raise ValueError('Duplicate content ID')
     d=byid['liang-2022'];d['sections'][2][3]='§2.5.1–2.5.2；§3.1–3.2';d['sections'][3][3]='§2.5.2，公式9–12；零范围处理为实现补充'
     aliases={'home','library','methods','notes','offline','search','lab','discover','my-library','workbook','glossary','coverage','my-work'}|set(byid)
-    for d in documents:
+    for d in corpus:
         if not re.fullmatch('[a-z0-9-]+',d['id']) or not d.get('sections'):raise ValueError('Invalid document')
         if d.get('sourceId') and (d['sourceId'] not in byid or byid[d['sourceId']]['type'] not in ('paper','thesis')):raise ValueError('Invalid canonical paper source')
         refs=re.findall(r'\[\[([a-z0-9-]+)\|',json.dumps(d,ensure_ascii=False))+(d.get('related') or [])+(d.get('sources') or [])
@@ -56,15 +63,17 @@ def main():
     files={f.name:f.read_bytes().decode('utf-8') for f in sorted((ROOT/'examples').iterdir()) if f.is_file() and f.suffix in {'.py','.R','.csv','.md','.json'}}
     for name,text in files.items():(out/'examples'/name).write_bytes(text.encode('utf-8'))
     inputs=sorted([*(ROOT/'content').glob('*.json'),*(ROOT/'src').glob('*'),*(ROOT/'examples').glob('*'),Path(__file__)])
-    inputs.append(ROOT/'scripts/research_leads.py')
+    inputs.extend([ROOT/'scripts/research_leads.py',ROOT/'scripts/phd_design.py',ROOT/'resources/phd-design.json'])
     inputs += [ROOT/'scripts/method_transfer.py',ROOT/'resources/method-transfer.json',ROOT/'resources/method-transfer-expanded.json',ROOT/'resources/method-transfer-ditzler.json']
     inputs += sorted((ROOT/'resources/research-leads').rglob('*')) if (ROOT/'resources/research-leads').exists() else []
     digest=hashlib.sha256(b''.join(f.read_bytes() for f in inputs if f.is_file())).hexdigest()[:12]
     data={'version':digest,'sourceCommit':a.source_commit,'updated':date,'documents':documents,'files':files}
+    data.update(researchModules=modules,phdDesign=design)
     if research_leads:data['researchLeads']=research_leads
     if method_transfers:data['methodTransfers']=method_transfers
     datajs='window.PAPER_DATA='+json.dumps(data,ensure_ascii=False).replace('<','\\u003c')+';\n'
     for name in ('index.html','style.css','app.js'):shutil.copyfile(ROOT/'src'/name,out/name)
+    add_assets(ROOT,out)
     css=(out/'style.css').read_text(encoding='utf-8')+'\n@media(max-width:800px){.reader .prose{font-size:var(--body-size)!important}}\n'
     (out/'style.css').write_text(css,encoding='utf-8');(out/'data.js').write_text(datajs,encoding='utf-8')
     (out/'icon.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192"><rect width="192" height="192" rx="36" fill="#175c50"/><path d="M55 145V46H115V99H66M66 58H104V87H66" fill="none" stroke="#f5f9f1" stroke-width="13"/></svg>')
@@ -80,7 +89,7 @@ def main():
         return '<p>'+text.replace('\n\n','</p><p>').replace('\n','<br>')+'</p>'
     def shell(title,body):return '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+html.escape(title)+' · Paper Lab</title><link rel="stylesheet" href="../style.css"></head><body><main style="max-width:850px;margin:auto;padding:28px"><p><a href="../index.html">Paper Lab</a> / <a href="index.html">静态目录</a></p>'+body+'</main></body></html>'
     index=[]
-    for d in documents:
+    for d in corpus:
         title=html.escape(d['title']);body='<header class="articlehead"><span class="eyebrow">'+html.escape(d.get('stage',''))+'</span><h1>'+title+'</h1><p>'+html.escape(d.get('en',''))+'</p><p>'+html.escape(d.get('citation',''))+'</p>'+rich(d.get('summary',''))+'</header>'
         if d.get('evidence'):body+='<div class="notice">核读范围：'+html.escape(d['evidence'])+'</div>'
         if d.get('url'):body+='<p><a target="_blank" rel="noopener noreferrer" href="'+html.escape(d['url'],quote=True)+'">原始文献来源 ↗</a></p>'
@@ -103,7 +112,11 @@ def main():
         for q,ans in d.get('quiz',[]):body+='<details open><summary>'+html.escape(q)+'</summary>'+rich(ans)+'</details>'
         if d.get('quiz'):body+='</section>'
         if d.get('sources'):body+='<h2>来源与应用</h2>'+''.join('<p><a href="'+i+'.html">'+html.escape(byid[i]['title'])+'</a></p>' for i in d['sources'])
-        (out/'read'/f'{d["id"]}.html').write_text(shell(d['title'],body),encoding='utf-8');index.append(f'<p><a href="{d["id"]}.html">{title}</a></p>')
+        if d['id']==design['id']:
+            body=static_design(d,phd)
+        page=shell(d['title'],body)
+        if d['id']==design['id']:page=page.replace('</head>','<link rel="stylesheet" href="../phd-design.css"></head>')
+        (out/'read'/f'{d["id"]}.html').write_text(page,encoding='utf-8');index.append(f'<p><a href="{d["id"]}.html">{title}</a></p>')
     (out/'read/index.html').write_text(shell('静态目录','<h1>论文与方法全文目录</h1>'+''.join(index)),encoding='utf-8')
     app=(out/'app.js').read_text(encoding='utf-8');base=(out/'index.html').read_text(encoding='utf-8')
     single=base.replace('<link rel="stylesheet" href="style.css">','<style>'+css+'body.single a[href^="read/"],body.single a[download]{display:none}</style>')
@@ -112,9 +125,13 @@ def main():
     # The standalone file is nested under downloads when served; never emit
     # broken sibling links, including literal templates inspected by link QA.
     single=single.replace('href="downloads/','href="./').replace('href="read/index.html"','href="../read/index.html"')
+    single=single.replace('<link rel="stylesheet" href="phd-design.css">','<style>'+(out/'phd-design.css').read_text(encoding='utf-8')+'</style>')
+    single=single.replace('<script src="phd-design.js"></script>','<script>'+(out/'phd-design.js').read_text(encoding='utf-8').replace('</script','<\\/script')+'</script>')
+    single=single.replace('href="read/phd-design.html"','href="../read/phd-design.html"')
     (out/'downloads/Paper-Lab-offline.html').write_text(single,encoding='utf-8')
     (out/'data.json').write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
     release={'version':digest,'sourceCommit':a.source_commit,'updated':date,'documents':len(documents),'paperEntries':sum(d['type'] in ('paper','thesis') for d in documents),'methodEntries':sum(d['type']=='method' for d in documents),'externalPDFsCached':False}
+    release['researchModules']={'guides':len(modules),'phdDesign':{k:design[k] for k in ('id','version','updated','records','contentSHA256')}}
     (out/'release.json').write_text(json.dumps(release,ensure_ascii=False,indent=2),encoding='utf-8')
     asset_paths=sorted('./'+str(f.relative_to(out)).replace('\\','/') for f in out.rglob('*') if f.is_file() and f.name not in {'.nojekyll','data.json'})
     (out/'sw.js').write_text("""'use strict';

@@ -1,0 +1,122 @@
+"""Check the current doctoral guide without changing the teaching corpus."""
+import hashlib
+import json
+import threading
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / 'dist/site'
+ROUTE = '#/phd-design'
+
+
+class Quiet(SimpleHTTPRequestHandler):
+    def log_message(self, *args):
+        pass
+
+
+def ready(page):
+    page.locator('.pd-module #s4').wait_for(state='attached')
+    page.evaluate('''() => new Promise(done =>
+        requestAnimationFrame(() => requestAnimationFrame(() => requestAnimationFrame(() => done(true)))))''')
+
+
+def layout(page):
+    assert page.evaluate('''() => document.documentElement.scrollWidth <= innerWidth+1''')
+    assert page.locator('.pd-module .pd-revision').count() == 15
+    assert page.locator('.pd-module .pd-field').count() == 18
+    assert page.locator('.pd-module .pd-steps a').count() == 3
+    assert page.locator('.pd-module .pd-aims dd').count() == 3
+    assert page.locator('.pd-module [id]').evaluate_all(
+        'els => new Set(els.map(el => el.id)).size === els.length')
+
+
+def run(browser, url):
+    source = (ROOT / 'resources/phd-design.json').read_bytes()
+    release = json.loads((OUT / 'release.json').read_text())['researchModules']['phdDesign']
+    assert release['contentSHA256'] == hashlib.sha256(source).hexdigest()
+    assert release['version'] == json.loads(source)['version']
+    errors = []
+    page = browser.new_page(viewport={'width': 1300, 'height': 900})
+    page.on('pageerror', lambda error: errors.append(str(error)))
+    page.set_default_timeout(8000)
+    page.goto(url + '#/home')
+    page.locator('.pd-entry').click()
+    ready(page)
+    layout(page)
+    assert page.locator('.pd-revision[open]').count() == 0
+    page.locator('.pd-tools button').first.click()
+    assert page.locator('.pd-revision[open]').count() == release['records']
+    page.locator('.pd-tools button').last.click()
+    assert page.locator('.pd-revision[open]').count() == 0
+    page.locator('.pd-steps a').first.click()
+    ready(page)
+    assert page.locator('#s0').bounding_box()['y'] < 220
+    page.locator('#rev-p1-scope summary').press('Enter')
+    page.locator('#rev-p1-scope-text').wait_for()
+    page.locator('#rev-p1-scope a').click()
+    ready(page)
+    assert page.locator('#rev-p1-scope[open]').count() == 1
+    page.locator('#note').fill('Synthetic design note')
+    page.reload()
+    ready(page)
+    assert page.locator('#note').input_value() == 'Synthetic design note'
+    # A saved annotation points at the text block, not its details ancestor.
+    page.goto(url + ROUTE + '/rev-p1-scope-text')
+    ready(page)
+    assert page.locator('#rev-p1-scope[open]').count() == 1
+    assert 0 <= page.locator('#rev-p1-scope').bounding_box()['y'] <= 240
+    assert page.evaluate("document.activeElement.tagName") == 'SUMMARY'
+    page.evaluate('window.scrollBy(0,145)')
+    page.wait_for_timeout(350)
+    y = page.evaluate('scrollY')
+    page.evaluate("""document.querySelector('a[href="#/home"]').click()""")
+    page.wait_for_selector('.pd-entry')
+    page.go_back()
+    ready(page)
+    assert page.locator('#rev-p1-scope[open]').count() == 1
+    assert abs(page.evaluate('scrollY') - y) < 10
+    for width in [320, 360, 390, 768, 1280]:
+        page.set_viewport_size({'width': width, 'height': 850})
+        page.evaluate("""document.body.classList.toggle('dark');
+            document.documentElement.style.setProperty('--body-size','21px')""")
+        layout(page)
+    page.goto(url + '#/liang-2022')
+    page.locator('#note').fill('Synthetic legacy note')
+    page.goto(url + ROUTE)
+    ready(page)
+    assert page.locator('#note').input_value() == 'Synthetic design note'
+    page.goto(url + '#/liang-2022')
+    assert page.locator('#note').input_value() == 'Synthetic legacy note'
+    page.close()
+    static = browser.new_page(java_script_enabled=False, viewport={'width': 390, 'height': 844})
+    static.goto(url + 'read/phd-design.html')
+    layout(static)
+    static.locator('#rev-p1-scope summary').click()
+    assert static.locator('#rev-p1-scope-text').is_visible()
+    static.close()
+    portable = browser.new_page(viewport={'width': 390, 'height': 844})
+    portable.on('pageerror', lambda error: errors.append(str(error)))
+    portable.context.set_offline(True)
+    portable.goto((OUT / 'downloads/Paper-Lab-offline.html').as_uri() + ROUTE + '/rev-p1-scope')
+    ready(portable)
+    layout(portable)
+    assert portable.locator('#rev-p1-scope[open]').count() == 1
+    portable.close()
+    assert not errors, errors
+
+
+if __name__ == '__main__':
+    with ThreadingHTTPServer(('127.0.0.1', 0), partial(Quiet, directory=str(OUT))) as server:
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        try:
+            with sync_playwright() as playwright:
+                browser = playwright.chromium.launch()
+                run(browser, f'http://127.0.0.1:{server.server_port}/')
+                browser.close()
+        finally:
+            server.shutdown()
+    print('PASS doctoral guide: links, disclosures, keyboard, history, notes, responsive, static and offline')
