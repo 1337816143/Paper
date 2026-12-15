@@ -76,3 +76,45 @@
 .pd-module .pd-language button{border:1px solid var(--line);color:var(--ink);background:var(--paper);border-radius:8px;min-height:44px;padding:7px 12px;font-size:14px}
 .pd-module .pd-language button[aria-pressed="true"]{background:var(--soft);color:var(--ink);border-color:var(--accent);font-weight:700}
 @media print{.pd-module .pd-language{display:none}}
+
+/* Chapter detail is always readable. Disclosures contain only the change log. */
+.pd-module .pd-detail,.pd-module .pd-unit{scroll-margin-top:100px;min-width:0}
+.pd-module .pd-detail{margin:26px 0 0}
+.pd-module .pd-detail h3{font-size:1.19em;line-height:1.45;margin:0 0 12px;color:var(--ink)}
+.pd-module .pd-outline{border-block:1px solid var(--line);padding:12px 0;margin:16px 0 20px}
+.pd-module .pd-outline ol{padding:0;margin:0;list-style:none}
+.pd-module .pd-outline>ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 22px}
+.pd-module .pd-outline li{margin:0;min-width:0;list-style:none}
+.pd-module .pd-outline>ol>.pd-lead{grid-column:1/-1;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.pd-module .pd-outline a,.pd-module .pd-unit :is(h4,h5)>a{display:flex;align-items:baseline;gap:.64em;min-width:0;color:inherit;text-decoration:none}
+.pd-module .pd-outline a{padding:6px 0;line-height:1.5;font-size:max(14px,.91em);font-weight:650;color:var(--ink)}
+.pd-module .pd-outline ol ol a{font-weight:450;padding:4px 0 4px .9em;font-size:max(14px,.88em)}
+.pd-module .pd-outline a:hover,.pd-module .pd-unit :is(h4,h5)>a:hover{text-decoration:underline;text-underline-offset:.2em}
+.pd-module .pd-position{flex:none;font:600 .9em/1.4 ui-monospace,monospace;font-variant-numeric:tabular-nums;color:var(--accent)}
+.pd-module .pd-unit :is(h4,h5){display:flex;align-items:baseline;justify-content:space-between;gap:.35em .7em;flex-wrap:wrap;font-size:1.12em;line-height:1.5;margin:0 0 7px;color:var(--ink);letter-spacing:0}
+.pd-module .pd-unit h5{font-size:1.01em}
+.pd-module .pd-unit :is(h4,h5)>a{flex:1 1 15em}
+.pd-module .pd-unit.pd-level-4{margin:24px 0 0;padding-top:18px;border-top:1px solid var(--line)}
+.pd-module .pd-outline+.pd-unit{border:0;padding:0}
+.pd-module .pd-unit.pd-level-5{margin:17px 0}
+.pd-module .pd-status{font-size:14px;font-weight:600;color:var(--accent)}
+.pd-module .pd-status-open{color:var(--warn)}
+.pd-module[data-pd-mode=both] .pd-status>.pd-en::before{content:" / "}
+.pd-module .pd-back{display:inline-block;color:var(--accent);font-size:14px;padding:5px 0;text-underline-offset:.25em}
+@media(max-width:680px){
+ .pd-module .pd-outline>ol{grid-template-columns:minmax(0,1fr)}
+ .pd-module .pd-outline a{padding-block:9px}
+ .pd-module .pd-outline ol ol a{padding-block:6px}
+ .pd-module .pd-level-4{margin-top:14px}
+}
+@media print{.pd-module .pd-back{display:none}.pd-module .pd-unit :is(h4,h5){break-after:avoid}}
+.pd-module .pd-jump{display:inline-block;font-size:14px;padding-block:5px;text-underline-offset:.22em}
+.pd-module .pd-framework h2{font-size:1.12em;line-height:1.6;color:var(--accent);margin:20px 0 9px;scroll-margin-top:100px}
+.pd-module .pd-framework p{font-size:var(--body-size,17px);line-height:1.8;margin:5px 0 14px}
+.pd-module .pd-framework .pd-links{border-left:2px solid var(--line);padding:0 12px;margin:14px 0}
+.pd-module .pd-framework .pd-links h3{font-size:1em;margin:0 0 6px}
+.pd-module .pd-framework .pd-links dl{margin:0}
+.pd-module .pd-framework .pd-links dl>div{display:grid;grid-template-columns:minmax(96px,17%) minmax(0,1fr);gap:10px;margin:6px 0}
+.pd-module .pd-framework .pd-links dt{font-size:14px;font-weight:600;line-height:1.5}
+.pd-module .pd-framework .pd-links dd{margin:0;line-height:1.75;font-size:var(--body-size,17px)}
+@media(max-width:640px){.pd-module .pd-framework .pd-links dl>div{display:block}.pd-module .pd-framework .pd-links dt{margin-bottom:3px}}

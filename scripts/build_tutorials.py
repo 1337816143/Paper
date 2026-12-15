@@ -131,7 +131,7 @@ def main():
     (out/'downloads/Paper-Lab-offline.html').write_text(single,encoding='utf-8')
     (out/'data.json').write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
     release={'version':digest,'sourceCommit':a.source_commit,'updated':date,'documents':len(documents),'paperEntries':sum(d['type'] in ('paper','thesis') for d in documents),'methodEntries':sum(d['type']=='method' for d in documents),'externalPDFsCached':False}
-    release['researchModules']={'guides':len(modules),'phdDesign':{k:design[k] for k in ('id','version','updated','records','contentSHA256','englishSHA256','languages')}}
+    release['researchModules']={'guides':len(modules),'phdDesign':{k:design[k] for k in ('id','version','updated','records','contentSHA256','englishSHA256','languages','outline')}}
     (out/'release.json').write_text(json.dumps(release,ensure_ascii=False,indent=2),encoding='utf-8')
     asset_paths=sorted('./'+str(f.relative_to(out)).replace('\\','/') for f in out.rglob('*') if f.is_file() and f.name not in {'.nojekyll','data.json'})
     (out/'sw.js').write_text("""'use strict';

@@ -26,8 +26,29 @@ def ready(page):
 
 def layout(page):
     assert page.evaluate('''() => document.documentElement.scrollWidth <= innerWidth+1''')
-    assert page.locator('.pd-module .pd-revision').count() == 15
+    module = json.loads((OUT/'release.json').read_text())['researchModules']['phdDesign']
+    assert page.locator('.pd-module .pd-revision').count() == module['records']
+    assert page.locator('.pd-module .pd-level-4').count() == module['outline']['sections']
+    assert page.locator('.pd-module .pd-level-5').count() == module['outline']['subsections']
+    assert page.locator('.pd-module [data-block^=pd-point-]').count() == module['outline']['paragraphs']
+    required = set('p1-scale p1-method p1-scope p1-division p1-purpose p2-data p2-references p2-tool p2-choice p2-interface p2-inputs p3-normal p3-timing p3-preseason p3-scenarios'.split())
+    ids = page.locator('.pd-module .pd-revision').evaluate_all("els => els.map(el=>el.id)")
+    assert {'rev-'+key for key in required} <= set(ids)
+    assert not page.locator('.pd-revision .pd-unit,.pd-revision .pd-detail').count()
     assert page.locator('.pd-module .pd-field').count() == 18
+    assert module['outline']['numberedSections'] + module['outline']['leads'] == module['outline']['sections']
+    assert page.locator('.pd-outline a').count() == module['outline']['sections'] + module['outline']['subsections']
+    assert page.locator('.pd-outline a').evaluate_all(
+        'links => links.every(link => !!document.getElementById(link.hash.split("/").pop().replace(/^#/,"")))')
+    assert page.locator('.pd-module .pd-framework').count() == 1
+    assert page.locator('.pd-framework .pd-links').count() == 3
+    assert page.locator('.pd-module .pd-outline>ol>.pd-lead').count() == module['outline']['leads']
+    for lang, suffix in [('zh','.json'),('en','.en.json')]:
+        expected = json.loads((ROOT/'resources'/('phd-design'+suffix)).read_text())['bridge']
+        assert page.locator('#pd-framework-purpose-1 .pd-'+lang).text_content() == expected
+    assert page.locator('.pd-detail').count() == 3
+    assert page.locator('.pd-detail [data-block^=pd-point-]').evaluate_all(
+        'rows => rows.every(row => !row.closest("details") && row.getBoundingClientRect().height > 5)')
     assert page.locator('.pd-module .pd-steps a').count() == 3
     assert page.locator('.pd-module .pd-aims dd').count() == 3
     assert page.locator('.pd-module [id]').evaluate_all(
@@ -44,7 +65,8 @@ def check_language(page, static=False):
         assert switch.locator('[aria-pressed=true]').count() == 1
         assert page.locator('.pd-revision[open]').count() == 1
         for part in ['h1', '#p1-question p', '#p2-how p', '#p3-validation p',
-                     '#s4 p', '.pd-aims dd', '#rev-p1-scope-text']:
+                     '#s4 p', '.pd-aims dd', '#rev-p1-scope-text',
+                     '#pd-framework-1', '.pd-links dd', '.pd-unit h5', '.pd-unit p']:
             for lang in ['zh','en']:
                 element = article.locator(part+' .pd-'+lang).first
                 assert element.is_visible() == (mode in [lang,'both']), (part,lang,mode)
